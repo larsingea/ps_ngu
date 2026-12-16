@@ -1,0 +1,15 @@
+[
+  {
+    "name": "Polyfeature",
+    "description": "Def",
+    "abstract": false,
+    "attributes": [
+      {
+        "name": "område",
+        "type": "GM_Surface",
+        "cardinality": "1",
+        "description": "def ger"
+      }
+    ]
+  }
+]
