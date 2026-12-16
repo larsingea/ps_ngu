@@ -1,0 +1,1055 @@
+[
+  {
+    "name": "FiktivDelelinje",
+    "description": "linje for å dele opp store flateobjekter\n\nMerknad:\nEn del produktspesifikasjoner benytter spesifikke fiktive delelinjer.",
+    "attributes": [
+      {
+        "name": "grense",
+        "type": "Kurve",
+        "description": "forløp som følger overgang mellom ulike fenomener",
+        "cardinality": "1"
+      }
+    ],
+    "abstract": false,
+    "relationships": {
+      "inheritance": [],
+      "associations": []
+    },
+    "package": "BunnsedimenterKornstørrelse-1.1"
+  },
+  {
+    "name": "Dataavgrensning",
+    "description": "generell avgrensningslinje, f.eks. mellom datasett med ulik kvalitet, innhold eller detaljering",
+    "attributes": [
+      {
+        "name": "grense",
+        "type": "Kurve",
+        "description": "forløp som følger overgang mellom ulike fenomener",
+        "cardinality": "1"
+      }
+    ],
+    "abstract": false,
+    "relationships": {
+      "inheritance": [
+        "FellesegenskaperAvgrensning"
+      ],
+      "associations": []
+    },
+    "package": "BunnsedimenterKornstørrelse-1.1"
+  },
+  {
+    "name": "FellesegenskaperKornstrFlate",
+    "description": "abstrakt objekt som bærer en rekke egenskaper som er fagområde-uavhengige og kan benyttes for alle objekttyper\nMerknad: Spesielt i produktspesifikasjonsarbeid vil en velge egenskaper og av grensningslinjer fra denne klassen.",
+    "attributes": [
+      {
+        "name": "identifikasjon",
+        "type": "Identifikasjon",
+        "description": "unik identifikasjon av et objekt",
+        "cardinality": "0..1",
+        "attributes": [
+          {
+            "name": "lokalId",
+            "type": "CharacterString",
+            "description": "lokal identifikator, tildelt av dataleverendør/dataforvalter. Den lokale identifikatoren er unik innenfor navnerommet, ingen andre objekter har samme identifikator.\n\nNOTE: Det er data leverendørens ansvar å sørge for at denne lokale identifikatoren er unik innenfor navnerommet.",
+            "cardinality": "1",
+            "taggedValues": {
+              "SOSI_navn": "LOKALID"
+            }
+          },
+          {
+            "name": "navnerom",
+            "type": "CharacterString",
+            "description": "navnerom som unikt identifiserer datakilden til objektet, starter med to bokstavs kode jfr ISO 3166. Benytter understreking  (\"_\") dersom data produsenten ikke er assosiert med bare et land.\n\nNOTE 1 : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og vil registreres i \"INSPIRE external  Object Identifier Namespaces Register\"\n\nEksempel: NO for Norge.",
+            "cardinality": "1",
+            "taggedValues": {
+              "SOSI_navn": "NAVNEROM"
+            }
+          },
+          {
+            "name": "versjonId",
+            "type": "CharacterString",
+            "description": "identifikasjon av en spesiell versjon av et geografisk objekt (instans), maksimum lengde på 25 karakterers. Dersom spesifikasjonen av et geografisk objekt med en identifikasjon inkludererer livsløpssyklusinformasjon, benyttes denne versjonId for å skille mellom ulike versjoner av samme objekt. versjonId er en unik  identifikasjon av versjonen.\n\nNOTE Maksimum lengde er valgt for å tillate tidsregistrering i henhold til  ISO 8601, slik som  \"2007-02-12T12:12:12+05:30\" som versjonId.",
+            "cardinality": "0..1",
+            "taggedValues": {
+              "SOSI_navn": "VERSJONID"
+            }
+          }
+        ],
+        "typeDescription": "Unik identifikasjon av et objekt, ivaretatt av den ansvarlige produsent/forvalter, som kan benyttes av eksterne applikasjoner som referanse til objektet.\n\nNOTE1 Denne eksterne objektidentifikasjonen må ikke forveksles med en tematisk objektidentifikasjon, slik som f.eks bygningsnummer.\n\nNOTE 2 Denne unike identifikatoren vil ikke endres i løpet av objektets levetid."
+      },
+      {
+        "name": "datauttaksdato",
+        "type": "Date",
+        "description": "dato for uttak fra en database\n\nMerknad:\nSkiller seg fra Kopidato ved at en ikke skiller på om det er uttak fra en originaldatabase eller en kopidatabase.",
+        "cardinality": "1",
+        "taggedValues": {
+          "SOSI_navn": "DATAUTTAKSDATO"
+        }
+      },
+      {
+        "name": "førsteDigitaliseringsdato",
+        "type": "Date",
+        "description": "dato når en representasjon av objektet i digital form første gang ble etablert\n\nMerknad:\nførsteDigitaliseringsdato kan skille seg fra førsteDatafangstdato ved at den første datafangsten skjedde analogt og gjort om til digital form senere i en produksjonsprosess.\nEventuelt at innlegging i databasen skjedde på et senere tidspunkt enn registreringen /observasjonen / målingen av objektet.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "SOSI_navn": "FØRSTEDIGITALISERINGSDATO"
+        }
+      }
+    ],
+    "abstract": true,
+    "relationships": {
+      "inheritance": [],
+      "associations": []
+    },
+    "package": "BunnsedimenterKornstørrelse-1.1"
+  },
+  {
+    "name": "GeolAvgrLinje",
+    "description": "generell avgrensning av geologisk objekt\n\n\n-- Definition --\ngeneral delimitation of geological object",
+    "attributes": [
+      {
+        "name": "grense",
+        "type": "Kurve",
+        "description": "forløp som følger overgang mellom ulike fenomener\n\n-- Definition --\ncourse follwing the transition between different real world phenomena",
+        "cardinality": "1"
+      }
+    ],
+    "abstract": false,
+    "relationships": {
+      "inheritance": [
+        "FellesegenskaperAvgrensning"
+      ],
+      "associations": []
+    },
+    "package": "BunnsedimenterKornstørrelse-1.1"
+  },
+  {
+    "name": "FellesegenskaperAvgrensning",
+    "description": "abstrakt objekt som bærer en rekke egenskaper som er fagområde-uavhengige og kan benyttes for alle objekttyper\nMerknad: Spesielt i produktspesifikasjonsarbeid vil en velge egenskaper og av grensningslinjer fra denne klassen.",
+    "attributes": [
+      {
+        "name": "identifikasjon",
+        "type": "Identifikasjon",
+        "description": "unik identifikasjon av et objekt",
+        "cardinality": "0..1",
+        "attributes": [
+          {
+            "name": "lokalId",
+            "type": "CharacterString",
+            "description": "lokal identifikator, tildelt av dataleverendør/dataforvalter. Den lokale identifikatoren er unik innenfor navnerommet, ingen andre objekter har samme identifikator.\n\nNOTE: Det er data leverendørens ansvar å sørge for at denne lokale identifikatoren er unik innenfor navnerommet.",
+            "cardinality": "1",
+            "taggedValues": {
+              "SOSI_navn": "LOKALID"
+            }
+          },
+          {
+            "name": "navnerom",
+            "type": "CharacterString",
+            "description": "navnerom som unikt identifiserer datakilden til objektet, starter med to bokstavs kode jfr ISO 3166. Benytter understreking  (\"_\") dersom data produsenten ikke er assosiert med bare et land.\n\nNOTE 1 : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og vil registreres i \"INSPIRE external  Object Identifier Namespaces Register\"\n\nEksempel: NO for Norge.",
+            "cardinality": "1",
+            "taggedValues": {
+              "SOSI_navn": "NAVNEROM"
+            }
+          },
+          {
+            "name": "versjonId",
+            "type": "CharacterString",
+            "description": "identifikasjon av en spesiell versjon av et geografisk objekt (instans), maksimum lengde på 25 karakterers. Dersom spesifikasjonen av et geografisk objekt med en identifikasjon inkludererer livsløpssyklusinformasjon, benyttes denne versjonId for å skille mellom ulike versjoner av samme objekt. versjonId er en unik  identifikasjon av versjonen.\n\nNOTE Maksimum lengde er valgt for å tillate tidsregistrering i henhold til  ISO 8601, slik som  \"2007-02-12T12:12:12+05:30\" som versjonId.",
+            "cardinality": "0..1",
+            "taggedValues": {
+              "SOSI_navn": "VERSJONID"
+            }
+          }
+        ],
+        "typeDescription": "Unik identifikasjon av et objekt, ivaretatt av den ansvarlige produsent/forvalter, som kan benyttes av eksterne applikasjoner som referanse til objektet.\n\nNOTE1 Denne eksterne objektidentifikasjonen må ikke forveksles med en tematisk objektidentifikasjon, slik som f.eks bygningsnummer.\n\nNOTE 2 Denne unike identifikatoren vil ikke endres i løpet av objektets levetid."
+      },
+      {
+        "name": "førsteDigitaliseringsdato",
+        "type": "Date",
+        "description": "dato når en representasjon av objektet i digital form første gang ble etablert\n\nMerknad:\nførsteDigitaliseringsdato kan skille seg fra førsteDatafangstdato ved at den første datafangsten skjedde analogt og gjort om til digital form senere i en produksjonsprosess.\nEventuelt at innlegging i databasen skjedde på et senere tidspunkt enn registreringen /observasjonen / målingen av objektet.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "SOSI_navn": "FØRSTEDIGITALISERINGSDATO"
+        }
+      },
+      {
+        "name": "oppdateringsdato",
+        "type": "Date",
+        "description": "dato for siste endring på objektetdataene\n\nMerknad:\nOppdateringsdato kan være forskjellig fra Datafangsdato ved at data som er registrert kan bufres en kortere eller lengre periode før disse legges inn i datasystemet (databasen).\n\n-Definition-\nDate and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "SOSI_navn": "OPPDATERINGSDATO"
+        }
+      },
+      {
+        "name": "datauttaksdato",
+        "type": "Date",
+        "description": "dato for uttak fra en database\n\nMerknad:\nSkiller seg fra Kopidato ved at en ikke skiller på om det er uttak fra en originaldatabase eller en kopidatabase.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "SOSI_navn": "DATAUTTAKSDATO"
+        }
+      },
+      {
+        "name": "temakvalitet",
+        "type": "TemaKvalitet",
+        "description": "kvaliteten på registrering/kartlegging av tema sett i forhold til faktiske forhold i naturen. Ulik tematisk oppløsning/generaliseringsgrad kan være styrt av temaets samfunnsmessige betydning, områdets arealmessige betydning eller prosjektets økonomi. Med nøyaktighet i denne sammenheng menes hvor korrekt registreringen avspeiler objektets posisjon i naturen og presisjonen i valg av tematisk innhold i forhold til generalisering\n\nMerknad: Tematisk oppløsning/generaliseringsgrad kan være styrt av temaets samfunnsmessige betydning, områdets arealmessige betydning eller prosjektets målsetning",
+        "cardinality": "0..1",
+        "valueDomain": {
+          "kind": "codelist",
+          "listedValues": [
+            {
+              "value": "Høyest mulig posisjonell og tematisk nøyaktighet",
+              "label": "Den geologiske observasjonen/registreringen er stedfestet med høyest mulig posisjonell og tematisk nøyaktighet for direkte bruk i kommunenes reguleringsplaner (Målestokk under 1:20.000)\n\n-- Definition --\nThe geological observation/registration is georeferenced with the highest possible positional and thematic accuracy for direct use in municipal development plans (Scale under 1:20.000)"
+            },
+            {
+              "value": "Høy posisjonell- og tematisk nøyaktighet, høy oppløsning, lite generalisering",
+              "label": "Registrering basert på det som for naturinformasjon må anses å være av høy posisjonell- og tematisk nøyaktighet (+/- 20 m). Høy oppløsning og lite generalisering. Kan anvendes i kommuneplanens arealdel. Minste arealenhet er 0.5-1 dekar (~M 1: 20.000)"
+            },
+            {
+              "value": "God posisjonell- og tematisk nøyaktighet, god oppløsning, noe generalisert",
+              "label": "Registrering stedfestet med nøyaktighet i terrenget på +/- 50m, akseptabelt for oversiktsinformasjon på kommunenivå (arealplan). Minste arealenhet er ca. 2 dekar for viktige tema, ca. 5 dekar for øvrige (~M 1:50.000)"
+            },
+            {
+              "value": "Lav posisjonell- og tematisk nøyaktighet, lav oppløsning, med generalisering",
+              "label": "Registrering med lav oppløsning (+/- 100 m) og hvor det er gjort generalisering, ofte basert på flyfototolkning. Minste gjengitte arealenhet ca. 10 dekar for viktige tema, ca 20 dekar for de øvrige. Kan med forbehold benyttes som oversiktsinformasjon på kommunenivå (~M 1:100.000)"
+            },
+            {
+              "value": "Meget lav posisjonell- og tematisk nøyaktighet, meget lav oppløsning, stor grad generalisert",
+              "label": "Registrering basert på oversiktskartlegging i liten målestokk. Meget lav oppløsning (+/- 250 m) og kan inneholde stor grad av generalisering. Minste arealenhet er ca. 60 dekar. Bør kun anvendes til regionale oversikter (~M 1:250.000)"
+            },
+            {
+              "value": "Meget lav posisjonell- og tematisk nøyaktighet, sterkt generalisert",
+              "label": "Beregnet for oversiktskart i meget små målestokker. Minste arealenhet er ca. 1000 dekar. Anvendelsesområdet er landsoversikter og oversikt over store regioner (~M > 250.000)."
+            }
+          ],
+          "definition": "kvaliteten på registrering/kartlegging av tema sett i forhold til faktiske forhold i naturen. Ulik tematisk oppløsning/generaliseringsgrad kan være styrt av temaets samfunnsmessige betydning, områdets arealmessige betydning eller prosjektets økonomi. Med nøyaktighet i denne sammenheng menes hvor korrekt registreringen avspeiler objektets posisjon i naturen og presisjonen i valg av tematisk innhold i forhold til generalisering\n\nMerknad: Tematisk oppløsning/generaliseringsgrad kan være styrt av temaets samfunnsmessige betydning, områdets arealmessige betydning eller prosjektets målsetning\n\n\n-- Definition - -\nthe quality of the registration/mapping of a geological thematic subject validated in relation to the actual conditions in nature, position accuracy and the preferred scale of the cartographic representation.",
+          "asDictionary": "false",
+          "codeList": "http://skjema.geonorge.no/SOSI/produktspesifikasjon/MarineBunnsedimenterKornstørrelse-20201201/TemaKvalitet"
+        },
+        "taggedValues": {
+          "SOSI_navn": "TEMAKVAL"
+        }
+      },
+      {
+        "name": "geolPavisningstype",
+        "type": "GeolPavisningstype",
+        "description": "hvor sikkert et geologisk objekt er påvist i terrenget, eller hvilken metode som ligger til grunn for å påvisningen/registreringen.",
+        "cardinality": "0..1",
+        "valueDomain": {
+          "kind": "codelist",
+          "listedValues": [
+            {
+              "value": "Ikke spesifisert",
+              "label": "Ikke spesifisert"
+            },
+            {
+              "value": "Sikker påvisning/observasjon",
+              "label": "Avgrensningen eller registreringen av objektet er påvist eller observert i felt"
+            },
+            {
+              "value": "Usikker påvisning/observasjon",
+              "label": "Ikke påvist/observert men antatt avgrensning/registrering av objekt"
+            },
+            {
+              "value": "Konstruert avgrensning",
+              "label": "Tilfeldig plassert avgrensning og meget usikker.  Benyttes blant annet under vann- eller breoverflater"
+            },
+            {
+              "value": "Geofysisk tolket grense",
+              "label": "Avgrensing basert på geofysiske indikasjoner"
+            },
+            {
+              "value": "Dårlig synlig agrensning i terrenget",
+              "label": "Basert på generalisert tolkning av objekter med små innbyrdes variasjoner (f.eks. skille mellom tynt humusdekke og bart fjell, eller mellom to svært like bergarter"
+            },
+            {
+              "value": "Overgangsmessig grense",
+              "label": "Glidende overgang mellom to bergarter,  jordarter ol."
+            },
+            {
+              "value": "Tolket avgrensning/registrering",
+              "label": "Avgrensinger av geologisk objekt eller delobjekt fremkommet ved generalisering, samtolkning eller aggregering"
+            },
+            {
+              "value": "Flyfototolket objekt eller delobjekt",
+              "label": "Flyfototolket objekt eller delobjekt"
+            },
+            {
+              "value": "Observasjon med usikker geografisk beliggenhet",
+              "label": "Observasjon med usikker geografisk beliggenhet"
+            },
+            {
+              "value": "Avgrensning ikke basert på geologi",
+              "label": "Der f.eks. en administrativ grense eller kystkontur har bidratt til avgrensing av et geologisk objekt"
+            },
+            {
+              "value": "Avgrensning basert på geofysiske data/metoder verifisert ved prøvetaking",
+              "label": "Avgrensning basert på geofysiske data/metoder verifisert ved prøvetaking"
+            },
+            {
+              "value": "Avgrensning basert på tolkning av tilgjengelige geologiske/geofysiske data (varierende oppløsning), litteratur og kart",
+              "label": "Avgrensning basert på tolkning av tilgjengelige geologiske/geofysiske data (varierende oppløsning), litteratur og kart"
+            },
+            {
+              "value": "Avgrensning basert på geologisk observasjon i felt, prøvetaking og analyser",
+              "label": "Avgrensning basert på geologisk observasjon i felt, prøvetaking og analyser"
+            },
+            {
+              "value": "Tolket avgrensning basert på tilgjengelig geologisk kartlegging",
+              "label": "Tolket avgrensning basert på tilgjengelig geologisk kartlegging"
+            },
+            {
+              "value": "Avgrensning basert på prøvetaking",
+              "label": "Avgrensning basert på prøvetaking"
+            },
+            {
+              "value": "Avgrensning basert på seismikk",
+              "label": "Avgrensning basert på seismikk"
+            },
+            {
+              "value": "Avgrensning basert på detaljerte dybdedata",
+              "label": "Avgrensing ved bruk av multistråleekkolodd og/eller interferometrisk sonar"
+            },
+            {
+              "value": "Avgrensning basert på backscatter data/sidescan.sonar",
+              "label": "Avgrensning basert på backscatter data/sidescan.sonar"
+            },
+            {
+              "value": "Avgrensning basert på prøvetaking og akustiske data/metoder",
+              "label": "Avgrensning basert på prøvetaking og akustiske data/metoder"
+            },
+            {
+              "value": "Avgrensning basert på akustiske data/metoder",
+              "label": "Avgrensning basert på akustiske data/metoder"
+            },
+            {
+              "value": "Avgrensning basert på flere metoder/datatyper",
+              "label": "Avgrensning basert på flere metoder/datatyper"
+            },
+            {
+              "value": "Avgrensning basert på undervannsfoto og/eller -video",
+              "label": "Avgrensning basert på undervannsfoto og/eller -video"
+            },
+            {
+              "value": "Avgrensning basert på akustiske data/metoder verifisert ved prøvetaking, foto o.l",
+              "label": "Avgrensning basert på akustiske data/metoder verifisert ved prøvetaking, foto o.l"
+            },
+            {
+              "value": "Avgrensningen er foretatt ut fra tolkning basert på tilgjengelige batymetriske data (varierende oppløsning), litteratur og kart",
+              "label": "Avgrensningen er foretatt ut fra tolkning basert på tilgjengelige batymetriske data (varierende oppløsning), litteratur og kart"
+            },
+            {
+              "value": "Avgrensning basert på Lidardata, flyfoto og/eller multi-/hyperspektrale bilder og eksisterende geologisk informasjon",
+              "label": "Avgrensning basert på Lidardata, flyfoto og/eller multi-/hyperspektrale bilder og eksisterende geologisk informasjon"
+            },
+            {
+              "value": "Avgrensning basert på romlig modellering basert på detaljerte dybdedata",
+              "label": "Avgrensning basert på romlig modellering basert på detaljerte dybdedata"
+            }
+          ],
+          "definition": "hvor sikkert et geologisk objekt er påvist i terrenget, eller hvilken metode som ligger til grunn for påvisningen/registreringen"
+        },
+        "taggedValues": {
+          "SOSI_navn": "GEOPÅVISNINGTYPE"
+        }
+      },
+      {
+        "name": "geolPavisningstypeNavn",
+        "type": "CharacterString",
+        "description": "hvor sikkert et geologisk objekt er påvist i terrenget, eller hvilken metode som ligger til grunn for å påvisningen/registreringen.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "SOSI_navn": "GEOPÅVISNINGTYPENAVN"
+        }
+      },
+      {
+        "name": "kvalitet",
+        "type": "Posisjonskvalitet",
+        "description": "beskrivelse av kvaliteten på stedfestingen\n\nMerknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.",
+        "cardinality": "0..1",
+        "attributes": [
+          {
+            "name": "målemetode",
+            "type": "Målemetode",
+            "description": "kode på metode for måling i grunnriss (x,y), og høyde (z) når metoden er den samme som ved måling i grunnriss",
+            "cardinality": "1",
+            "valueDomain": {
+              "kind": "codelist",
+              "listedValues": [
+                {
+                  "value": "Terrengmålt: Uspesifisert måleinstrument",
+                  "label": "Målt i terrenget , uspesifisert metode/måleinstrument"
+                },
+                {
+                  "value": "Terrengmålt: Totalstasjon",
+                  "label": "Målt i terrenget med totalstasjon"
+                },
+                {
+                  "value": "Terrengmålt: Teodolitt og el avstandsmåler",
+                  "label": "Målt i terrenget med teodolitt og elektronisk avstandsmåler"
+                },
+                {
+                  "value": "Terrengmålt: Teodolitt og målebånd",
+                  "label": "Målt i terrenget med teodolitt og målebånd"
+                },
+                {
+                  "value": "Terrengmålt: Ortogonalmetoden",
+                  "label": "Målt i terrenget, ortogonalmetoden"
+                },
+                {
+                  "value": "Utmål",
+                  "label": "Punkt beregnet på bakgrunn av måling mot andre punkter, slik som to avstander eller avstand og retning\n\n-- Definition --\nPoint calculated on the basis of other items, such as two distances or distance + direction."
+                },
+                {
+                  "value": "Tatt fra plan",
+                  "label": "Tatt fra plan eller godkjent tiltak"
+                },
+                {
+                  "value": "Annet  (denne har ingen mening, bør fjernes?)",
+                  "label": "Annet"
+                },
+                {
+                  "value": "Stereoinstrument",
+                  "label": "Målt i stereoinstrument, uspesifisert instrument"
+                },
+                {
+                  "value": "Aerotriangulert",
+                  "label": "Punkt beregnet ved aerotriangulering\n\n-- Definition --\nPoint calculated by aerotriangulation"
+                },
+                {
+                  "value": "Stereoinstrument: Analytisk plotter",
+                  "label": "Målt i stereoinstrument, analytisk plotter"
+                },
+                {
+                  "value": "Stereoinstrument: Autograf",
+                  "label": "Målt i stereoinstrument, autograf, analogt instrument"
+                },
+                {
+                  "value": "Stereoinstrument: Digitalt",
+                  "label": "Målt i stereoinstrument, digitalt instrument"
+                },
+                {
+                  "value": "Scannet fra kart",
+                  "label": "Geometri overført fra kart maskinelt ved hjelp av skanner, uspesifisert kartmedium"
+                },
+                {
+                  "value": "Skannet fra kart: Blyantoriginal",
+                  "label": "Geometri overført fra kart maskinelt ved hjelp av skanner. Kartmedium er blyantoriginal"
+                },
+                {
+                  "value": "Skannet fra kart: Rissefolie",
+                  "label": "Geometri overført fra kart maskinelt ved hjelp av skanner. Kartmedium er rissefolie"
+                },
+                {
+                  "value": "Skannet fra kart: Transparent folie, god kvalitet",
+                  "label": "Geometri overført fra kart maskinelt ved hjelp av skanner. Kartmedium er transparent folie av  god kvalitet."
+                },
+                {
+                  "value": "Skannet fra kart: Transparent folie, mindre god kvalitet",
+                  "label": "Geometri overført fra kart maskinelt ved hjelp av skanner. Kartmedium er transparent folie av mindre god kvalitet"
+                },
+                {
+                  "value": "Skannet fra kart: Papirkopi",
+                  "label": "Geometri overført fra kart maskinelt ved hjelp av skanner. Kartmedium er papirkopi."
+                },
+                {
+                  "value": "Flybåren laserscanner",
+                  "label": "Målt med laserskanner fra fly"
+                },
+                {
+                  "value": "Bilbåren laser",
+                  "label": "Målt med laserskanner plassert i kjøretøy"
+                },
+                {
+                  "value": "Lineær referanse",
+                  "label": "brukes for objekter som er stedfestet med lineær referanse, enten disse leveres med stedfesting kun som lineære referanser, eller med koordinatgeometri avledet fra lineære referanser"
+                },
+                {
+                  "value": "Digitaliseringbord: Ortofoto eller flybilde",
+                  "label": "Geometri overført fra ortofoto eller flybilde ved hjelp av manuell registrering på et digitaliseringsbord, uspesifisert bildemedium"
+                },
+                {
+                  "value": "Digitaliseringbord: Ortofoto, film",
+                  "label": "Geometri overført fra ortofoto ved hjelp av manuell registrering på et digitaliseringsbord. Bildemedium er film"
+                },
+                {
+                  "value": "Digitaliseringbord: Ortofoto, fotokopi",
+                  "label": "Geometri overført fra ortofoto ved hjelp av manuell registrering på et digitaliseringsbord. Bildemedium er fotokopi"
+                },
+                {
+                  "value": "Digitaliseringbord: Flybilde, film",
+                  "label": "Geometri overført fra flybilde ved hjelp av manuell registrering på et digitaliseringsbord. Bildemedium er film"
+                },
+                {
+                  "value": "Digitaliseringbord: Flybilde, fotokopi",
+                  "label": "Geometri overført fra flybilde ved hjelp av manuell registrering på et digitaliseringsbord. Bildemedium er fotokopi"
+                },
+                {
+                  "value": "Digitalisert på skjerm fra ortofoto",
+                  "label": "Geometri overført fra ortofoto ved hjelp av manuell registrering på skjerm"
+                },
+                {
+                  "value": "Digitalisert på skjerm fra satellittbilde",
+                  "label": "Geometri overført fra satellittbilde ved hjelp av manuell registrering på skjerm"
+                },
+                {
+                  "value": "Digitalisert på skjerm fra andre digitale rasterdata",
+                  "label": "Digitalisert på skjerm fra andre digitale rasterdata"
+                },
+                {
+                  "value": "Digitalisert på skjerm fra tolkning av seismikk",
+                  "label": "Digitalisert på skjerm fra tolkning av seismikk"
+                },
+                {
+                  "value": "Vektorisering av laserdata",
+                  "label": "Vektorisering fra laserdata, brukes også der vektoriseringen støttes av ortofoto"
+                },
+                {
+                  "value": "Digitaliseringsbord: Kart",
+                  "label": "Geometri overført fra kart ved hjelp av manuell registrering på et digitaliseringsbord, medium uspesifisert"
+                },
+                {
+                  "value": "Digitaliseringsbord: Kart, blyantoriginal",
+                  "label": "Geometri overført fra kart ved hjelp av manuell registrering på et digitaliseringsbord. Kartmedium er blyantoriginal"
+                },
+                {
+                  "value": "Digitaliseringsbord: Kart, rissefoile",
+                  "label": "Geometri overført fra kart ved hjelp av manuell registrering på et digitaliseringsbord. Kartmedium er rissefolie"
+                },
+                {
+                  "value": "Digitaliseringsbord: Kart, transparent foile, god kvalitet",
+                  "label": "Geometri overført fra kart ved hjelp av manuell registrering på et digitaliseringsbord. Kartmedium er transparent folie av god kvalitet, samkopi"
+                },
+                {
+                  "value": "Digitaliseringsbord: Kart, transparent foile, mindre god kvalitet",
+                  "label": "Geometri overført fra kart ved hjelp av manuell registrering på et digitaliseringsbord. Kartmedium er transparent folie av mindre god kvalitet, samkopi"
+                },
+                {
+                  "value": "Digitaliseringsbord: Kart, papirkopi",
+                  "label": "Geometri overført fra kart ved hjelp av manuell registrering på et digitaliseringsbord. Kartmedium er papirkopi"
+                },
+                {
+                  "value": "Digitalisert på skjerm fra skannet kart",
+                  "label": "Geometri overført fra kart ved hjelp av manuell registrering på skjerm, medium skannet kart (raster), samkopi"
+                },
+                {
+                  "value": "Genererte data (interpolasjon)",
+                  "label": "Genererte data, interpolasjonsmetode. Ikke nærmere spesifisert"
+                },
+                {
+                  "value": "Genererte data (interpolasjon): Terrengmodell",
+                  "label": "Genererte data, interpolasjonsmetode, fra terrengmodell"
+                },
+                {
+                  "value": "Genererte data (interpolasjon): Vektet middel",
+                  "label": "Genererte data, interpolasjonsmetode, vektet middel"
+                },
+                {
+                  "value": "Genererte data: Fra annen geometri",
+                  "label": "Genererte data: Sirkelgeometri, korridor eller annen geometri generert ut fra f.eks et punkt eller en linje (f.eks midtlinje veg)"
+                },
+                {
+                  "value": "Genererte data: Generalisering",
+                  "label": "Genererte data: Generalisering"
+                },
+                {
+                  "value": "Genererte data: Sentralpunkt",
+                  "label": "Genererte data: Sentralpunkt"
+                },
+                {
+                  "value": "Genererte data: Sammenknytningspunkt, randpunkt",
+                  "label": "Genererte data: Sammenknytningspunkt (f.eks mellom ulike kartlegginger), randpunkt (f.eks mellom ulike kilder til kart)"
+                },
+                {
+                  "value": "Koordinater hentet fra GAB",
+                  "label": "Koordinater hentet fra GAB, forløperen til registerdelen av matrikkelen"
+                },
+                {
+                  "value": "Koordinater hentet fra JREG",
+                  "label": "Koordinater hentet fra JREG, jordregisteret"
+                },
+                {
+                  "value": "Beregnet",
+                  "label": "Beregnet, uspesifisert hvordan"
+                },
+                {
+                  "value": "Spesielle metoder",
+                  "label": "Spesielle metoder, uspesifisert"
+                },
+                {
+                  "value": "Spesielle metoder: Målt med stikkstang",
+                  "label": "Spesielle metoder: Målt med stikkstang"
+                },
+                {
+                  "value": "Spesielle metoder: Målt med waterstang",
+                  "label": "Spesielle metoder: Målt med waterstang"
+                },
+                {
+                  "value": "Spesielle metoder: Målt med målehjul",
+                  "label": "Spesielle metoder: Målt med målehjul"
+                },
+                {
+                  "value": "Spesielle metoder: Målt med stigningsmåler",
+                  "label": "Spesielle metoder: Målt med stigningsmåler"
+                },
+                {
+                  "value": "Fastsatt punkt",
+                  "label": "Punkt fastsatt ut fra et grunnlag (kart, bilde), f.eks ved partenes enighet ved en oppmålingsforretning"
+                },
+                {
+                  "value": "Fastsatt ved dom eller kongelig resolusjon",
+                  "label": "Geometri fastsatt ved dom, lov, traktat eller kongelig resolusjon"
+                },
+                {
+                  "value": "Annet (spesifiseres i filhode) ( bør vel fjernes, blir borte ved overføring mellom systemer)",
+                  "label": "Annet (spesifiseres i filhode)"
+                },
+                {
+                  "value": "Frihåndstegning",
+                  "label": "Digitalisert ut fra frihåndstegning.  Frihåndstegning er basert på svært grovt grunnlag eller ikke noe grunnlag"
+                },
+                {
+                  "value": "Frihåndstegning på kart",
+                  "label": "Digitalisert fra krokering på kart, dvs grovt skissert på kart"
+                },
+                {
+                  "value": "Frihåndstegning på skjerm",
+                  "label": "Digitalisert ut fra frihåndstegning (direkte på skjerm). Frihåndstegning er basert på svært grovt grunnlag eller ikke noe grunnlag"
+                },
+                {
+                  "value": "Treghetsstedfesting",
+                  "label": "Treghetsstedfesting"
+                },
+                {
+                  "value": "GNSS: Kodemåling, relative målinger",
+                  "label": "Innmålt med satellittbaserte systemer for navigasjon og posisjonering med global dekning (f.eks GPS, GLONASS, GALILEO): Kodemåling, relative målinger."
+                },
+                {
+                  "value": "GNSS: Kodemåling, enkle målinger",
+                  "label": "Innmålt med satellittbaserte systemer for navigasjon og posisjonering med global dekning (f.eks GPS, GLONASS, GALILEO): Kodemåling, enkle målinger."
+                },
+                {
+                  "value": "GNSS: Fasemåling, statisk måling",
+                  "label": "Innmålt med satellittbaserte systemer for navigasjon og posisjonering med global dekning (f.eks GPS, GLONASS, GALILEO): Fasemåling statisk måling."
+                },
+                {
+                  "value": "GNSS: Fasemåling, andre metoder",
+                  "label": "Innmålt med satellittbaserte systemer for navigasjon og posisjonering med global dekning (f.eks GPS, GLONASS, GALILEO): Fasemåling andre metoder."
+                },
+                {
+                  "value": "Kombinasjon av GNSS/Treghet",
+                  "label": "Kombinasjon av GPS/Treghet"
+                },
+                {
+                  "value": "GNSS: Fasemåling RTK",
+                  "label": "Innmålt med satellittbaserte systemer for navigasjon og posisjonering med global dekning (f.eks GPS, GLONASS, GALILEO).: Fasemåling RTK (realtids kinematisk måling)"
+                },
+                {
+                  "value": "GNSS: Fasemåling , float-løsning",
+                  "label": "Innmålt med satellittbaserte systemer for navigasjon og posisjonering med global dekning (f.eks GPS, GLONASS, GALILEO). Fasemåling float-løsning"
+                },
+                {
+                  "value": "Ukjent målemetode",
+                  "label": "Målemetode er ukjent"
+                }
+              ],
+              "definition": "metode som ligger til grunn for registrering av posisjon\n\n\n-- Definition - -\nmethod on which registration of position is based",
+              "asDictionary": "false",
+              "codeList": "http://skjema.geonorge.no/SOSI/produktspesifikasjon/MarineBunnsedimenterKornstørrelse-20201201/Målemetode"
+            }
+          },
+          {
+            "name": "målemetodeNavn",
+            "type": "CharacterString",
+            "description": "navn på metode for måling i grunnriss (x,y), og høyde (z) når metoden er den samme som ved måling i grunnriss",
+            "cardinality": "0..1",
+            "taggedValues": {
+              "SOSI_navn": "MÅLEMETODENAVN"
+            }
+          },
+          {
+            "name": "nøyaktighet",
+            "type": "Integer",
+            "description": "punktstandardavviket i grunnriss for punkter samt tverravvik for linjer\n\nMerknad:\nOppgitt i cm",
+            "cardinality": "0..1",
+            "taggedValues": {
+              "SOSI_navn": "NØYAKTIGHET"
+            }
+          }
+        ],
+        "typeDescription": "beskrivelse av kvaliteten på stedfestingen"
+      },
+      {
+        "name": "medium",
+        "type": "Medium",
+        "description": "objektets beliggenhet i forhold til jordoverflaten\n\nEksempel:\nPå bro, i tunnel, inne i et bygningsmessig anlegg, etc.",
+        "cardinality": "0..1",
+        "valueDomain": {
+          "kind": "codelist",
+          "listedValues": [
+            {
+              "value": "Alltid i vann",
+              "label": "Alltid i vann"
+            },
+            {
+              "value": "I bygning/bygningsmessig anlegg",
+              "label": "I bygning/bygningsmessig anlegg"
+            },
+            {
+              "value": "I luft",
+              "label": "I luft"
+            },
+            {
+              "value": "På isbre",
+              "label": "På isbre"
+            },
+            {
+              "value": "På sjøbunnen",
+              "label": "På sjøbunnen"
+            },
+            {
+              "value": "På terrenget/på bakkenivå",
+              "label": "default"
+            },
+            {
+              "value": "På vannoverflaten",
+              "label": "På vannoverflaten"
+            },
+            {
+              "value": "Tidvis under vann",
+              "label": "Tidvis under vann"
+            },
+            {
+              "value": "Under isbre",
+              "label": "Under isbre"
+            },
+            {
+              "value": "Under sjøbunnen",
+              "label": "Under sjøbunnen"
+            },
+            {
+              "value": "Under terrenget",
+              "label": "Under terrenget"
+            },
+            {
+              "value": "Ukjent",
+              "label": "ukjent"
+            }
+          ],
+          "definition": "objektets beliggenhet i forhold til jordoverflaten\n\nEksempel:\nVeg på bro, i tunnel, inne i et bygningsmessig anlegg, etc."
+        }
+      },
+      {
+        "name": "opphav",
+        "type": "CharacterString",
+        "description": "referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde\n\nMerknad:\nKan også beskrive navn på person og årsak til oppdatering",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "SOSI_navn": "OPPHAV"
+        }
+      }
+    ],
+    "abstract": true,
+    "relationships": {
+      "inheritance": [],
+      "associations": []
+    },
+    "package": "BunnsedimenterKornstørrelse-1.1"
+  },
+  {
+    "name": "LosmasseGrense",
+    "description": "avgrensning av ulike typer løsmasser (jordarter)",
+    "attributes": [
+      {
+        "name": "grense",
+        "type": "Kurve",
+        "description": "forløp som følger overgang mellom ulike fenomener",
+        "cardinality": "1"
+      }
+    ],
+    "abstract": false,
+    "relationships": {
+      "inheritance": [
+        "FellesegenskaperAvgrensning"
+      ],
+      "associations": []
+    },
+    "package": "BunnsedimenterKornstørrelse-1.1"
+  },
+  {
+    "name": "KornstrFlate",
+    "description": "areal hvor løsmasser/sedimenter har samme kornstørrelse\nMerknad:\nKornstørrelseflate må ha enten sedKornstorrelse eller losmKornstorrelse, sedKornstorrelse gjelder for kartlegging marint/i sjø - mens losmKornstorrelse gjelder for kartlegging på land.",
+    "attributes": [
+      {
+        "name": "område",
+        "type": "Flate",
+        "description": "objektets utstrekning",
+        "cardinality": "1"
+      },
+      {
+        "name": "sedKornstørrelse",
+        "type": "SedKornstorrelse",
+        "description": "klassifisering av sedimentene basert på kornstørrelsessammensetning.",
+        "cardinality": "1",
+        "valueDomain": {
+          "kind": "codelist",
+          "listedValues": [
+            {
+              "value": "Uspesifisert",
+              "label": "Kornstørrelse ikke angitt"
+            },
+            {
+              "value": "Tynt eller usammenhengende sedimentdekke over berggrunn",
+              "label": "Veksling mellom små sedimentbassenger, bart fjell og/eller bart fjell med tynt/usammenhengende sedimentdekke. Sedimenter har varierende kornstørrelse"
+            },
+            {
+              "value": "Bart fjell",
+              "label": "Områder med bart fjell uten sedimentdekke"
+            },
+            {
+              "value": "Leire",
+              "label": "Leir:silt >2:1 og leir+silt >90%, sand <10%, grus <2%"
+            },
+            {
+              "value": "Organisk slam",
+              "label": "Leir:silt fra 1:2 til 2:1 og leir+silt >90%, sand <10%, grus <2%. Høyt innhold av organisk materiale"
+            },
+            {
+              "value": "Slam",
+              "label": "Leir:silt fra 1:2 til 2:1 og leir+silt >90%, sand < 10%, grus <2%"
+            },
+            {
+              "value": "Slam med blokker av sedimenter",
+              "label": "Slam i veksling med blokker av harde sedimenter"
+            },
+            {
+              "value": "Sandholdig leire",
+              "label": "Leir:silt >2:1 og leir+silt >50%, sand <50%, grus <2%"
+            },
+            {
+              "value": "Sandholdig slam",
+              "label": "Leir:silt >2:1 og leir+silt >50%, sand <50%, grus <2%"
+            },
+            {
+              "value": "Silt",
+              "label": "Leir:silt <1:2 og leir+silt >90%, sand <10%, grus <2%"
+            },
+            {
+              "value": "Sandholdig silt",
+              "label": "Silt:leir >2:1 og leir+silt >50%, sand <50%, grus <2%"
+            },
+            {
+              "value": "Leirholdig sand",
+              "label": "Sand >50%,  leir:silt >2:1 og leir+silt <50%, grus <2%"
+            },
+            {
+              "value": "Slamholdig sand",
+              "label": "Sand >50%, leir:silt fra 1:2 til 2:1 og leir+silt <50%, grus <2%"
+            },
+            {
+              "value": "Siltholdig sand",
+              "label": "Sand >50%, silt:leir >2:1 og leir+silt <50%, grus <2%"
+            },
+            {
+              "value": "Fin sand",
+              "label": "Sand >90%, inkluderer fin og veldig fin sand (Wentworth, 1922)"
+            },
+            {
+              "value": "Sand",
+              "label": "Sand >90%, leir+silt <10%, grus <2%"
+            },
+            {
+              "value": "Grov sand",
+              "label": "Sand >90%, inkluderer medium, grov og veldig grov sand (Wentworth, 1922)"
+            },
+            {
+              "value": "Grusholdig slam",
+              "label": "Sand:silt+leir <1:9, grus 2-30%"
+            },
+            {
+              "value": "Grusholdig sandholdig slam",
+              "label": "Sand:silt+leir fra 1:9 til 1:1, grus 2-30%"
+            },
+            {
+              "value": "Grusholdig slamholdig sand",
+              "label": "Sand:silt+leir fra 1:1 til 9:1, grus 2-30%"
+            },
+            {
+              "value": "Grusholdig sand",
+              "label": "Sand:silt+leir >9:1, grus 2-30%"
+            },
+            {
+              "value": "Slamholdig grus",
+              "label": "Sand:silt+leir <1:1, grus 30-80%"
+            },
+            {
+              "value": "Slamholdig sandholdig grus",
+              "label": "Sand:silt+leir fra 1:1 til 9:1, grus 30-80%"
+            },
+            {
+              "value": "Sandholdig grus",
+              "label": "Sand: silt+leir >9:1, grus 30-80%"
+            },
+            {
+              "value": "Grus",
+              "label": "Grus >80%"
+            },
+            {
+              "value": "Grus og stein",
+              "label": "Dominans av grus og stein"
+            },
+            {
+              "value": "Grus, stein og blokk",
+              "label": "Dominans av grus, stein og blokk"
+            },
+            {
+              "value": "Stein og blokk",
+              "label": "Dominans av stein og blokk"
+            },
+            {
+              "value": "Sand, grus og stein",
+              "label": "Dominans av sand, grus og stein"
+            },
+            {
+              "value": "Sand og blokk",
+              "label": "Bimodal bunntype med hyppige forekomster av blokker på sandbunn."
+            },
+            {
+              "value": "Slam/sand og stein/blokk",
+              "label": "Bimodal bunntype der stein/blokk forekommer hyppig i områder dominert av finkornige sedimenter"
+            },
+            {
+              "value": "Slam og sand med grus, stein og blokk",
+              "label": "Finkornige sedimenter med varierende innslag av grovere kornstørrelser"
+            },
+            {
+              "value": "Stein/blokk med slam-/sanddekke",
+              "label": "Stein og/eller blokk overdekt av finkornig materiale"
+            },
+            {
+              "value": "Sand, grus, stein og blokk",
+              "label": "Sand, grus, stein og blokk i vekslende sammensetning"
+            },
+            {
+              "value": "Harde sedimenter eller sedimentære bergarter",
+              "label": "Blotning av konsoliderte sedimenter eller sedimentære bergarter på havbunnen"
+            },
+            {
+              "value": "Biogent materiale",
+              "label": "Slam, sand og grus av biologisk opprinnelse"
+            },
+            {
+              "value": "Antropogent materiale",
+              "label": "Sedimenter tilført eller sterkt påvirket av menneskers aktivitet. Kornstørrelser kan variere fra leir til blokker."
+            }
+          ],
+          "definition": "klassifisering av sedimentene basert på kornstørrelsessammensetning\nEksempel: <b>Slamholdig grus</b>. Sand:silt+leir <1:1, grus 30-80% betyr at sedimentet består av 30-80% grus, og i de øvrige 20-70% er innholdet av slam (silt+leire) større enn innholdet av sand."
+        },
+        "taggedValues": {
+          "SOSI_navn": "SEDKORNSTR"
+        }
+      },
+      {
+        "name": "sedKornstørrelseNavn",
+        "type": "CharacterString",
+        "description": "klassifisering av sedimentene basert på kornstørrelsessammensetning.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "SOSI_navn": "SEDKORNSTØRRELSENAVN"
+        }
+      },
+      {
+        "name": "gravbarhet",
+        "type": "Gravbarhet",
+        "description": "angivelse av om det er lett eller vanskelig å grave i havbunnen. Inndelingen er basert på sedimentfordeling, og angir både hvor enkelt det er å grave i bunnen og den forventede stabiliteten til det utgravde området.",
+        "cardinality": "0..1",
+        "valueDomain": {
+          "kind": "codelist",
+          "listedValues": [
+            {
+              "value": "Gravbar, stabil grøft",
+              "label": "Finkornete leir- og siltholdige sedimenter"
+            },
+            {
+              "value": "Gravbar, ustabil grøft",
+              "label": "Grus- og sandholdige sedimenter"
+            },
+            {
+              "value": "Vanskelig gravbar",
+              "label": "Grove sedimenter, steinrik bunn"
+            },
+            {
+              "value": "Ikke gravbar",
+              "label": "Bart fjell eller fjell med tynt sedimentdekke; sedimentære bergarter"
+            }
+          ],
+          "definition": "angivelse av om det er lett eller vanskelig å grave i havbunnen. Inndelingen er basert på sedimentfordeling, og angir både hvor enkelt det er å grave i bunnen og den forventede stabiliteten til det utgravde området."
+        }
+      },
+      {
+        "name": "gravbarhetNavn",
+        "type": "CharacterString",
+        "description": "angivelse av om det er lett eller vanskelig å grave i havbunnen. Inndelingen er basert på sedimentfordeling, og angir både hvor enkelt det er å grave i bunnen og den forventede stabiliteten til det utgravde området.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "SOSI_navn": "GRAVBARHETNAVN"
+        }
+      }
+    ],
+    "abstract": false,
+    "relationships": {
+      "inheritance": [
+        "FellesegenskaperKornstrFlate"
+      ],
+      "associations": [
+        {
+          "target": "FiktivDelelinje",
+          "role": "avgrensning",
+          "cardinality": "0..*"
+        },
+        {
+          "target": "Dataavgrensning",
+          "role": "avgrensning",
+          "cardinality": "0..*"
+        },
+        {
+          "target": "GeolAvgrLinje",
+          "role": "avgrensning",
+          "cardinality": "0..*"
+        },
+        {
+          "target": "LosmasseGrense",
+          "role": "avgrensning",
+          "cardinality": "0..*"
+        },
+        {
+          "target": "KartbladKant",
+          "role": "avgrensning",
+          "cardinality": "0..*"
+        }
+      ]
+    },
+    "package": "BunnsedimenterKornstørrelse-1.1"
+  },
+  {
+    "name": "KartbladKant",
+    "description": "avgrensningslinje for et kart som dekker et nærmere angitt geografisk område, ofte basert på en offentlig kartbladinndeling",
+    "attributes": [
+      {
+        "name": "grense",
+        "type": "Kurve",
+        "description": "forløp som følger overgang mellom ulike fenomener",
+        "cardinality": "1"
+      }
+    ],
+    "abstract": false,
+    "relationships": {
+      "inheritance": [
+        "FellesegenskaperAvgrensning"
+      ],
+      "associations": []
+    },
+    "package": "BunnsedimenterKornstørrelse-1.1"
+  }
+]

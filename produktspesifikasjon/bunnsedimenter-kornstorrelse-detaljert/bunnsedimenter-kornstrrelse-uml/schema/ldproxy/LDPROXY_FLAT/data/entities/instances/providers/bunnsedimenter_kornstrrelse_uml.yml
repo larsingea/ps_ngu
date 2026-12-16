@@ -1,0 +1,182 @@
+---
+id: bunnsedimenter_kornstrrelse_uml
+enabled: true
+providerType: FEATURE
+providerSubType: SQL
+nativeCrs:
+  code: 25833
+  forceAxisOrder: NONE
+nativeTimeZone: Europe/Oslo
+connectionInfo:
+  database: FIXME
+  host: FIXME
+  user: FIXME
+  password: FIXME-base64-encoded
+  schemas:
+  - public
+sourcePathDefaults:
+  primaryKey: objid
+  sortKey: objid
+types:
+  dataavgrensning:
+    sourcePath: /dataavgrensning
+    type: OBJECT
+    objectType: Dataavgrensning
+    description: "generell avgrensningslinje, f.eks. mellom datasett med ulik kvalitet, innhold eller detaljering"
+    properties:
+      oid:
+        sourcePath: objid
+        type: INTEGER
+        role: ID
+      grense:
+        sourcePath: grense
+        type: GEOMETRY
+        role: PRIMARY_GEOMETRY
+        geometryType: LINE_STRING
+        description: forløp som følger overgang mellom ulike fenomener
+        constraints:
+          required: true
+  fiktivdelelinje:
+    sourcePath: /fiktivdelelinje
+    type: OBJECT
+    objectType: FiktivDelelinje
+    description: |-
+      linje for å dele opp store flateobjekter
+
+      Merknad:
+      En del produktspesifikasjoner benytter spesifikke fiktive delelinjer.
+    properties:
+      oid:
+        sourcePath: objid
+        type: INTEGER
+        role: ID
+      grense:
+        sourcePath: grense
+        type: GEOMETRY
+        role: PRIMARY_GEOMETRY
+        geometryType: LINE_STRING
+        description: forløp som følger overgang mellom ulike fenomener
+        constraints:
+          required: true
+  geolavgrlinje:
+    sourcePath: /geolavgrlinje
+    type: OBJECT
+    objectType: GeolAvgrLinje
+    description: |-
+      generell avgrensning av geologisk objekt
+
+
+      -- Definition --
+      general delimitation of geological object
+    properties:
+      oid:
+        sourcePath: objid
+        type: INTEGER
+        role: ID
+      grense:
+        sourcePath: grense
+        type: GEOMETRY
+        role: PRIMARY_GEOMETRY
+        geometryType: LINE_STRING
+        description: |-
+          forløp som følger overgang mellom ulike fenomener
+
+          -- Definition --
+          course follwing the transition between different real world phenomena
+        constraints:
+          required: true
+  kartbladkant:
+    sourcePath: /kartbladkant
+    type: OBJECT
+    objectType: KartbladKant
+    description: "avgrensningslinje for et kart som dekker et nærmere angitt geografisk område, ofte basert på en offentlig kartbladinndeling"
+    properties:
+      oid:
+        sourcePath: objid
+        type: INTEGER
+        role: ID
+      grense:
+        sourcePath: grense
+        type: GEOMETRY
+        role: PRIMARY_GEOMETRY
+        geometryType: LINE_STRING
+        description: forløp som følger overgang mellom ulike fenomener
+        constraints:
+          required: true
+  kornstrflate:
+    sourcePath: /kornstrflate
+    type: OBJECT
+    objectType: KornstrFlate
+    description: |-
+      areal hvor løsmasser/sedimenter har samme kornstørrelse
+      Merknad:
+      Kornstørrelseflate må ha enten sedKornstorrelse eller losmKornstorrelse, sedKornstorrelse gjelder for kartlegging marint/i sjø - mens losmKornstorrelse gjelder for kartlegging på land.
+    properties:
+      oid:
+        sourcePath: objid
+        type: INTEGER
+        role: ID
+      område:
+        sourcePath: område
+        type: GEOMETRY
+        role: PRIMARY_GEOMETRY
+        geometryType: POLYGON
+        description: objektets utstrekning
+        constraints:
+          required: true
+      sedKornstørrelse:
+        sourcePath: sedkornstørrelse
+        type: STRING
+        description: klassifisering av sedimentene basert på kornstørrelsessammensetning.
+        constraints:
+          codelist: SedKornstorrelse
+          required: true
+      sedKornstørrelseNavn:
+        sourcePath: sedkornstørrelsenavn
+        type: STRING
+        description: klassifisering av sedimentene basert på kornstørrelsessammensetning.
+      gravbarhet:
+        sourcePath: gravbarhet
+        type: STRING
+        description: "angivelse av om det er lett eller vanskelig å grave i havbunnen. Inndelingen er basert på sedimentfordeling, og angir både hvor enkelt det er å grave i bunnen og den forventede stabiliteten til det utgravde området."
+        constraints:
+          codelist: Gravbarhet
+      gravbarhetNavn:
+        sourcePath: gravbarhetnavn
+        type: STRING
+        description: "angivelse av om det er lett eller vanskelig å grave i havbunnen. Inndelingen er basert på sedimentfordeling, og angir både hvor enkelt det er å grave i bunnen og den forventede stabiliteten til det utgravde området."
+      avgrensning:
+        sourcePath: "[objid=kornstrflateobjid]KornstrFlate_avgrensning/[kartbladkantobjid=objid]kartbladkant"
+        type: OBJECT_ARRAY
+        objectType: Link
+        constraints:
+          minOccurrence: 0
+        properties:
+          title:
+            sourcePath: objid
+            type: STRING
+            label: KartbladKant-title
+          href:
+            sourcePath: objid
+            type: STRING
+            label: KartbladKant-ID
+            transformations:
+            - stringFormat: "{{serviceUrl}}/collections/kartbladkant/items/{{value}}"
+  losmassegrense:
+    sourcePath: /losmassegrense
+    type: OBJECT
+    objectType: LosmasseGrense
+    description: avgrensning av ulike typer løsmasser (jordarter)
+    properties:
+      oid:
+        sourcePath: objid
+        type: INTEGER
+        role: ID
+      grense:
+        sourcePath: grense
+        type: GEOMETRY
+        role: PRIMARY_GEOMETRY
+        geometryType: LINE_STRING
+        description: forløp som følger overgang mellom ulike fenomener
+        constraints:
+          required: true
