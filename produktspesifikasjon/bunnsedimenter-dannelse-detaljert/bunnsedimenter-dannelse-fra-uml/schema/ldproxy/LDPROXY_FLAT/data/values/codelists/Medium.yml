@@ -1,0 +1,21 @@
+---
+label: Medium
+description: |-
+  objektets beliggenhet i forhold til jordoverflaten
+
+  Eksempel:
+  Veg på bro, i tunnel, inne i et bygningsmessig anlegg, etc.
+entries:
+  Alltid i vann: Alltid i vann
+  I bygning/bygningsmessig anlegg: I bygning/bygningsmessig anlegg
+  I luft: I luft
+  På isbre: På isbre
+  På sjøbunnen: På sjøbunnen
+  På terrenget/på bakkenivå: På terrenget/på bakkenivå
+  På vannoverflaten: På vannoverflaten
+  Tidvis under vann: Tidvis under vann
+  Ukjent: Ukjent
+  Under isbre: Under isbre
+  Under sjøbunnen: Under sjøbunnen
+  Under terrenget: Under terrenget
+sourceType: TEMPLATES

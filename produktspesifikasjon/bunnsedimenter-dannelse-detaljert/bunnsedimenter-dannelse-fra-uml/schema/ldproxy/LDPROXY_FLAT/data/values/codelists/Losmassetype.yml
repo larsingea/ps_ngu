@@ -1,0 +1,107 @@
+---
+label: Losmassetype
+description: |-
+  kvartærgeologiske løsmassetyper (jordartstyper)
+
+  Merknad: Nærmere forklaring til definisjoner og dannelsesmåte er å finne i heftet; Kvartærgeologisk kart over Norge, 1:1 mill., tema jordarter (Thoresen M, Norges geologiske undersøkelse, 1991) og i NGU intern-rapport 2001.018 (Bergstrøm m.fl.).
+entries:
+  Avsmeltningsmorene (Ablasjonsmorene): Avsmeltningsmorene (Ablasjonsmorene)
+  Bart fjell: Bart fjell
+  Bart fjell/fjell med tynt torvdekke, uspesifisert: "Bart fjell/fjell med tynt torvdekke, uspesifisert"
+  Bart fjell/fjell med usammenhengende eller tynt løsmassedekke: Bart fjell/fjell med usammenhengende eller tynt løsmassedekke
+  Bioklastisk avsetning (maringeologi): Bioklastisk avsetning (maringeologi)
+  Breelv- og bresjø-/brekammeravsetning (Glasifluvial og glasilakustrin avsetning): Breelv- og bresjø-/brekammeravsetning (Glasifluvial og glasilakustrin avsetning)
+  Breelv- og elveavsetning: Breelv- og elveavsetning
+  Breelvavsetning (Glasifluvial avsetning): Breelvavsetning (Glasifluvial avsetning)
+  Bresjø-/brekammer og innsjøavsetning (Glasilakustrin og lakustrin avsetning): Bresjø-/brekammer og innsjøavsetning (Glasilakustrin og lakustrin avsetning)
+  Bresjø-/eller brekammeravsetning (Glasilakustrin avsetning): Bresjø-/eller brekammeravsetning (Glasilakustrin avsetning)
+  Debrisstrømavsetning (maringeologi): Debrisstrømavsetning (maringeologi)
+  Drumlin: Drumlin
+  Dypmarin avsetning (maringeologi): Dypmarin avsetning (maringeologi)
+  Elve- og bekkeavsetning (Fluvial avsetning): Elve- og bekkeavsetning (Fluvial avsetning)
+  Elveavsetning, sammenhengende dekke: "Elveavsetning, sammenhengende dekke"
+  Elvee- og bekkeavsetning, usammenhengende eller tynt dekke: "Elvee- og bekkeavsetning, usammenhengende eller tynt dekke"
+  Estuarin avsetning (maringeologi): Estuarin avsetning (maringeologi)
+  Fjellskredavsetning, stedvis med stor mektighet: "Fjellskredavsetning, stedvis med stor mektighet"
+  Fjellskredavsetning, usammenhengende eller tynt dekke: "Fjellskredavsetning, usammenhengende eller tynt dekke"
+  Flomavsetning: Flomavsetning
+  Flomavsetning bresjøtapping (uspesifisert): Flomavsetning bresjøtapping (uspesifisert)
+  Flomavsetning fra bresjøtapping, sammenhengende: "Flomavsetning fra bresjøtapping, sammenhengende"
+  Flomavsetning fra bresjøtapping, usammenhengende eller tynt dekke over berggrunnen: "Flomavsetning fra bresjøtapping, usammenhengende eller tynt dekke over berggrunnen"
+  Flomavsetning, usammenhengende eller tynt dekke: "Flomavsetning, usammenhengende eller tynt dekke"
+  Fluvial deltaavsetning (maringeologi): Fluvial deltaavsetning (maringeologi)
+  Forvitringsmateriale: Forvitringsmateriale
+  Forvitringsmateriale, ikke inndelt etter mektighet: "Forvitringsmateriale, ikke inndelt etter mektighet"
+  Forvitringsmateriale, stein- og blokkrikt (blokkhav): "Forvitringsmateriale, stein- og blokkrikt (blokkhav)"
+  Forvitringsmateriale, usammenhengende eller tynt dekke over berggrunnen: "Forvitringsmateriale, usammenhengende eller tynt dekke over berggrunnen"
+  Fyllmasse (antropogent materiale): Fyllmasse (antropogent materiale)
+  Glasifluvial deltaavsetning (maringeologi): Glasifluvial deltaavsetning (maringeologi)
+  Glasimarin avsetning (maringeologi): Glasimarin avsetning (maringeologi)
+  Grunnmarin avsetning (maringeologi): Grunnmarin avsetning (maringeologi)
+  Harde sedimenter eller sedimentære bergarter (maringeologi): Harde sedimenter eller sedimentære bergarter (maringeologi)
+  Haugformet breelvavsetning (Kame): Haugformet breelvavsetning (Kame)
+  Hav- og fjordavsetning, sammenhengende dekke, stedvis med stor mektighet: "Hav- og fjordavsetning, sammenhengende dekke, stedvis med stor mektighet"
+  Hav- og fjordavsetning, uspesifisert: "Hav- og fjordavsetning, uspesifisert"
+  Hav-, fjord- og strandavsetning, usammenhengende eller tynt dekke over berggrunnen: "Hav-, fjord- og strandavsetning, usammenhengende eller tynt dekke over berggrunnen"
+  Innsjøavsetning (Lakustrin avsetning): Innsjøavsetning (Lakustrin avsetning)
+  Iskontaktavsetning (maringeologi): Iskontaktavsetning (maringeologi)
+  Jord- og flomskredavsetning: Jord- og flomskredavsetning
+  Jord- og flomskredavsetning, usammenhengende eller tynt dekke: "Jord- og flomskredavsetning, usammenhengende eller tynt dekke"
+  Jordskred- og steinsprangavsetning, stedvis  med stor mektighet: "Jordskred- og steinsprangavsetning, stedvis  med stor mektighet"
+  Jordskred- og steinsprangavsetning, usammenhengende eller tynt dekke: "Jordskred- og steinsprangavsetning, usammenhengende eller tynt dekke"
+  Kanalsavsetning (maringeologi): Kanalsavsetning (maringeologi)
+  Karbonatskorpe (maringeologi): Karbonatskorpe (maringeologi)
+  Konturittavsetning (maringeologi): Konturittavsetning (maringeologi)
+  Lagdelte sedimenter (>1 m) over debrisstrøm (maringeologi): Lagdelte sedimenter (>1 m) over debrisstrøm (maringeologi)
+  Leirskredavsetning, stedvis med stor mektighet: "Leirskredavsetning, stedvis med stor mektighet"
+  Leirskredavsetning, usammenhengende eller tynt dekke over berggrunnen: "Leirskredavsetning, usammenhengende eller tynt dekke over berggrunnen"
+  Levé avsetning (maringeologi): Levé avsetning (maringeologi)
+  Løsmasser/berggrunn under vann, uspesifisert: "Løsmasser/berggrunn under vann, uspesifisert"
+  Marin bunnstrømavsetning (maringeologi): Marin bunnstrømavsetning (maringeologi)
+  Marin gytje: Marin gytje
+  Marin strandavsetning, sammenhengende dekke: "Marin strandavsetning, sammenhengende dekke"
+  Marin suspensjonsavsetning (maringeologi): Marin suspensjonsavsetning (maringeologi)
+  Menneskepåvirket materiale, ikke nærmere spesifisert: "Menneskepåvirket materiale, ikke nærmere spesifisert"
+  Morene med tynt dekke av finkornige sedimenter: Morene med tynt dekke av finkornige sedimenter
+  Morene med tynt dekke av glasimarine sedimenter: Morene med tynt dekke av glasimarine sedimenter
+  Moreneleire: Moreneleire
+  Morenemateriale, sammenhengende dekke, stedvis med stor mektighet: "Morenemateriale, sammenhengende dekke, stedvis med stor mektighet"
+  Morenemateriale, usammenhengende eller tynt dekke over berggrunnen: "Morenemateriale, usammenhengende eller tynt dekke over berggrunnen"
+  Morenemateriale, uspesifisert: "Morenemateriale, uspesifisert"
+  Randmorene/randmorenesone: Randmorene/randmorenesone
+  Rogenmorene: Rogenmorene
+  Ryggformet breelvavsetning (Esker): Ryggformet breelvavsetning (Esker)
+  Sammenhengende løsmassedekke av flere jordarter: Sammenhengende løsmassedekke av flere jordarter
+  Sigejord med høyt organisk innhold: Sigejord med høyt organisk innhold
+  Skjellsand (maringeologi): Skjellsand (maringeologi)
+  Skredmateriale og hemipelagiske avsetninger (maringeologi): Skredmateriale og hemipelagiske avsetninger (maringeologi)
+  Skredmateriale, dekket av yngre sedimenter (maringeologi): "Skredmateriale, dekket av yngre sedimenter (maringeologi)"
+  Skredmateriale, delvis dekket av yngre sedimenter (maringeologi): "Skredmateriale, delvis dekket av yngre sedimenter (maringeologi)"
+  Skredmateriale, ikke inndelt etter mektighet: "Skredmateriale, ikke inndelt etter mektighet"
+  Skredmateriale, sammenhengende dekke: "Skredmateriale, sammenhengende dekke"
+  Skredmateriale, usammenhengende eller tynt dekke: "Skredmateriale, usammenhengende eller tynt dekke"
+  Snø- og jordskredavsetning, stedvis med stor mektighet: "Snø- og jordskredavsetning, stedvis med stor mektighet"
+  Snø- og jordskredavsetning, usammenhengende eller tynt dekke: "Snø- og jordskredavsetning, usammenhengende eller tynt dekke"
+  Snø- og steinsprangavsetning, stedvis med stor mektighet: "Snø- og steinsprangavsetning, stedvis med stor mektighet"
+  Snø- og steinsprangavsetning, usammenhengende eller tynt dekke: "Snø- og steinsprangavsetning, usammenhengende eller tynt dekke"
+  Snøskredavsetning, stedvis med stor mektighet: "Snøskredavsetning, stedvis med stor mektighet"
+  Snøskredavsetning, usammenhengende eller tynt dekke: "Snøskredavsetning, usammenhengende eller tynt dekke"
+  Steinbreavsetning: Steinbreavsetning
+  Steinrikt sigende skråningsmateriale: Steinrikt sigende skråningsmateriale
+  Steinskredavsetning, stedvis med stor mektighet: "Steinskredavsetning, stedvis med stor mektighet"
+  Steinskredavsetning, usammenhengende eller tynt dekke: "Steinskredavsetning, usammenhengende eller tynt dekke"
+  Steinsprangavsetning, stedvis med stor mektighet: "Steinsprangavsetning, stedvis med stor mektighet"
+  Steinsprangavsetning, usammenhengende eller tynt dekke: "Steinsprangavsetning, usammenhengende eller tynt dekke"
+  Steintipp: Steintipp
+  Strandavsetning innsjø og/eller bresjø: Strandavsetning innsjø og/eller bresjø
+  Tidevannsavsetning (maringeologi): Tidevannsavsetning (maringeologi)
+  Torv og myr: Torv og myr
+  Turbitittavsetning (maringeologi): Turbitittavsetning (maringeologi)
+  Tynt dekke av organisk materiale over berggrunn: Tynt dekke av organisk materiale over berggrunn
+  Undersjøisk vifteavsetning (maringeologi): Undersjøisk vifteavsetning (maringeologi)
+  Usammenhengende eller tynt løsmassedekke over berggrunnen, flere løsmassetyper, uspesifisert: "Usammenhengende eller tynt løsmassedekke over berggrunnen, flere løsmassetyper, uspesifisert"
+  Uspesifisert marin avsetning (maringeologi): Uspesifisert marin avsetning (maringeologi)
+  Utvaskingslag (maringeologi): Utvaskingslag (maringeologi)
+  Vindavsetning (Eolisk avsetning): Vindavsetning (Eolisk avsetning)
+  Vulkanosedimentær avsetning (maringeologi): Vulkanosedimentær avsetning (maringeologi)
+sourceType: TEMPLATES
