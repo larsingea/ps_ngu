@@ -1,0 +1,76 @@
+---
+id: egen_modell
+enabled: true
+providerType: FEATURE
+providerSubType: SQL
+nativeCrs:
+  code: 25833
+  forceAxisOrder: NONE
+nativeTimeZone: Europe/Oslo
+connectionInfo:
+  database: FIXME
+  host: FIXME
+  user: FIXME
+  password: FIXME-base64-encoded
+  schemas:
+  - public
+sourcePathDefaults:
+  primaryKey: objid
+  sortKey: objid
+types:
+  borehull:
+    sourcePath: /borehull
+    type: OBJECT
+    objectType: Borehull
+    description: Def her
+    properties:
+      oid:
+        sourcePath: objid
+        type: INTEGER
+        role: ID
+      identifikasjon_lokalId:
+        sourcePath: identifikasjon_lokalid
+        type: STRING
+        label: identifikasjon_lokalId
+        description: "lokal identifikator av et objekt Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet. For FKB-data benyttes UUID som lokalId."
+        constraints:
+          required: true
+      identifikasjon_navnerom:
+        sourcePath: identifikasjon_navnerom
+        type: STRING
+        label: identifikasjon_navnerom
+        description: "navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI Eksempel: http://data.geonorge.no/SentraltStedsnavnsregister/1.0 Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no"
+        constraints:
+          required: true
+      identifikasjon_versjonId:
+        sourcePath: identifikasjon_versjonid
+        type: STRING
+        label: identifikasjon_versjonId
+        description: identifikasjon av en spesiell versjon av et geografisk objekt (instans)
+  grunnundersøkelser:
+    sourcePath: /grunnundersøkelser
+    type: OBJECT
+    objectType: Grunnundersøkelser
+    description: Definisjon kommer her
+    properties:
+      oid:
+        sourcePath: objid
+        type: INTEGER
+        role: ID
+      undersPkt:
+        sourcePath: "[objid=grunnundersøkelserobjid]Grunnundersøkelser_undersPkt/[borehullobjid=objid]borehull"
+        type: OBJECT_ARRAY
+        objectType: Link
+        constraints:
+          minOccurrence: 0
+        properties:
+          title:
+            sourcePath: objid
+            type: STRING
+            label: Borehull-title
+          href:
+            sourcePath: objid
+            type: STRING
+            label: Borehull-ID
+            transformations:
+            - stringFormat: "{{serviceUrl}}/collections/borehull/items/{{value}}"

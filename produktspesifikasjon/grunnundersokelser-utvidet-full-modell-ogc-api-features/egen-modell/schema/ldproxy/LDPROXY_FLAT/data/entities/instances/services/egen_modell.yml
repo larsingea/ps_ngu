@@ -1,0 +1,15 @@
+---
+id: egen_modell
+label: FIXME
+description: FIXME
+enabled: true
+serviceType: OGC_API
+collections:
+  borehull:
+    id: borehull
+    label: borehull
+    enabled: true
+  grunnundersøkelser:
+    id: grunnundersøkelser
+    label: grunnundersøkelser
+    enabled: true
