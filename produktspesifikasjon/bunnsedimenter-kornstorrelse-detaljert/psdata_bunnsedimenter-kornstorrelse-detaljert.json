@@ -1,0 +1,468 @@
+{
+  "overview": "Denne produktspesifikasjonen er autogenerert fra metadata i Geonorge og datamodell fra SOSI modellregister og/eller OGC API Features. Noe ekstra informasjon kan ha blitt lagt til gjennom manuell prosess. Produktspesifikasjonen er i henhold til standarden: 'Geografisk informasjon - Dataproduktspesifikasjoner' (ISO19131:2022)",
+  "title": "Bunnsedimenter (kornstørrelse), detaljert",
+  "format": "text/html",
+  "date": {
+    "creation": "2005-08-15",
+    "revision": "2026-11-19"
+  },
+  "language": "nor",
+  "contact": {
+    "individualName": "Sigrid Elvenes",
+    "organizationName": "Norges geologiske undersøkelse",
+    "logo": "https://register.geonorge.no/data/organizations/970188290_NGU_hovedlogo_svart.svg thumbnail.png",
+    "electronicMailAddress": "Sigrid.Elvenes@ngu.no",
+    "role": "owner"
+  },
+  "identificationSection": {
+    "title": "Bunnsedimenter (kornstørrelse), detaljert",
+    "abstract": "Datasettet viser kornstørrelsessammensetning i sjøbunnssedimentenes øvre del (øverste 0-10 cm av sjøbunnen). I egenskapstabellen til datasettet er det gitt opplysninger om de forskjellige kornstørrelsesklasser og hvilken benevnelse som brukes ut fra innholdet av ulike fraksjoner i sedimenter. Ved å bruke ulike symbologier designet for å vise innholdet av enkelte kornstørrelsesfraksjoner, kan datasettet vises som en rekke mer spesialiserte kart, f.eks. Slaminnhold i sedimenter eller Dominerende kornstørrelse.",
+    "purpose": {
+      "summary": "Kart som viser løsmasser / sedimenter klassifisert etter kornstørrelse gir en god oversikt over sedimentasjonsmiljøet og sjøbunnens beskaffenhet. Ved å gruppere kornstørrelsesklasser på en geologisk grunnet måte kan datasettet visualiseres som andre temakart, som f.eks. Bunnfellingsområder (områder der det skjer avsetning av finkornete sedimenter), og Gravbarhet (sedimenter gruppert og presentert etter hvor enkelt det er å grave i bunnen)",
+      "useCase": {
+        "name": "Bruksområde",
+        "summary": "Datasettet kan anvendes som underlag i overordnet areal- og miljøplanlegging, sårbarhetsanalyser, habitatskartlegging, i forbindelse med installasjoner på sjøbunnen osv. Ut fra informasjon om kornstørrelsesfordeling kan det videreutvikles andre tema som f.eks. Gravbarhet, Bunnfellingsområder, Ankringsforhold osv."
+      }
+    },
+    "topicCategory": [
+      "Geovitenskapelig informasjon"
+    ],
+    "spatialRepresentationType": "Vektor",
+    "spatialResolution": {
+      "equivalentScale": "10000"
+    },
+    "supplementalInformation": "Datasettet dekker kun enkelte områder i norske fjorder og kystnært hav, der ulike kartleggingsprosjekter har sørget for detaljert informasjon om havbunnen. Detaljeringsgrad varierer fra sted til sted. Kartene er digitalisert med tanke på presentasjon i målestokk 1:10 000 - 1:50 000 (detaljert kartlegging). Tolkningsrunnlag for dette datasettet er detaljerte digitale dybdedata, fulldekkende bunnreflektivitetsdata og grunnseismikk, samt undervannsfoto og -video og bunnprøver. Det finnes en rekke ferdige symboliseringsfiler i Digital kartografi, som kan brukes til å vise kornstørrelse som mer spesialiserte kart.",
+    "uniqueId": "https://data.geonorge.no/sosi/geologi/bunnsediment_kornstor_detalj",
+    "keyword": [
+      "avsetning",
+      "sediment",
+      "bart fjell",
+      "bunntyper",
+      "grus",
+      "hav",
+      "havbunn",
+      "kornstørrelse",
+      "leir",
+      "løsmasser",
+      "marin",
+      "overflatesediment",
+      "sand",
+      "silt",
+      "slam",
+      "stein",
+      "sjøbunn",
+      "bunnfellingsområder",
+      "gravbarhet",
+      "fjord",
+      "detaljert",
+      "kornfraksjon",
+      "miljøvariabler",
+      "dominerende kornstørrelse",
+      "finmaterialinnhold",
+      "NiN",
+      "Havområder",
+      "Inspire",
+      "Norge digitalt",
+      "geodataloven",
+      "Mareano",
+      "ØkologiskGrunnkart",
+      "MarineGrunnkart",
+      "fellesDatakatalog",
+      "Geologi",
+      "NGU",
+      "GEOS",
+      "HASUT",
+      "Marine Grunnkart i kystsonen"
+    ],
+    "restriction": {
+      "resourceConstraints": {
+        "useLimitations": "Detaljnivået på datasettet tilsier bruk innenfor kartmålestokken: 1:20.000 - 1:150.000."
+      },
+      "legalConstraints": {
+        "accessConstraints": "Åpne data",
+        "useConstraints": "Lisens",
+        "license": "Norsk lisens for offentlige data (NLOD)",
+        "licenseUrl": "http://data.norge.no/nlod/no/1.0"
+      },
+      "securityConstraints": {
+        "classification": "Ugradert"
+      }
+    },
+    "contact": [
+      {
+        "individualName": "Sigrid Elvenes",
+        "organizationName": "Norges geologiske undersøkelse",
+        "electronicMailAddress": "Sigrid.Elvenes@ngu.no",
+        "role": "owner"
+      },
+      {
+        "individualName": "Janne Grete Wesche",
+        "organizationName": "Norges geologiske undersøkelse",
+        "electronicMailAddress": "metadataansvarlig@ngu.no",
+        "role": "pointOfContact"
+      },
+      {
+        "individualName": "Aave Lepland",
+        "organizationName": "Norges geologiske undersøkelse",
+        "electronicMailAddress": "Aave.Lepland@ngu.no",
+        "role": "publisher"
+      }
+    ],
+    "maintenance": "Etter behov",
+    "extent": {
+      "geographicElement": {
+        "westBoundLongitude": "4.0",
+        "eastBoundLongitude": "30.0",
+        "southBoundLatitude": "57.0",
+        "northBoundLatitude": "81.0"
+      },
+      "geographicDescription": [
+        "Norge",
+        "Hvaler",
+        "Froan",
+        "Fosnes",
+        "Oslofjorden",
+        "Andfjorden",
+        "Vågsfjorden",
+        "Sørøysundet",
+        "Rijpfjorden",
+        "Kongsfjorden",
+        "Nordfjord"
+      ]
+    },
+    "date": {
+      "creation": "2005-08-15",
+      "publication": "2005-08-15",
+      "revision": "2026-11-19"
+    },
+    "language": "nor"
+  },
+  "scopeSection": [
+    {
+      "specificationScope": {
+        "scopeIdentification": "Hele datasettet",
+        "level": "dataset",
+        "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
+      }
+    },
+    {
+      "specificationScope": {
+        "scopeIdentification": "Bunnsedimenter kornstørrelse UML",
+        "level": "dataset",
+        "levelDescription": "Datamodell fra SOSI UML"
+      }
+    }
+  ],
+  "referenceSystemSection": {
+    "spatialReferenceSystem": [
+      {
+        "code": "EPSG:25832",
+        "name": "EUREF89 UTM sone 32, 2d"
+      },
+      {
+        "code": "EPSG:25833",
+        "name": "EUREF89 UTM sone 33, 2d"
+      },
+      {
+        "code": "EPSG:25835",
+        "name": "EUREF89 UTM sone 35, 2d"
+      },
+      {
+        "code": "EPSG:32632",
+        "name": "WGS84 UTM sone 32, 2d"
+      },
+      {
+        "code": "EPSG:32633",
+        "name": "WGS84 UTM sone 33, 2d"
+      },
+      {
+        "code": "EPSG:32635",
+        "name": "WGS84 UTM sone 35, 2d"
+      },
+      {
+        "code": "EPSG:4326",
+        "name": "WGS84 Geografisk"
+      },
+      {
+        "code": "EPSG:25832",
+        "name": "EUREF89 UTM sone 32, 2d"
+      }
+    ]
+  },
+  "dataQualitySection": {
+    "scope": {
+      "level": "dataset"
+    },
+    "report": [
+      {
+        "nameOfMeasure": "COMMISSION REGULATION (EU) No 1089/2010 of 23 November 2010 implementing Directive 2007/2/EC of the European Parliament and of the Council as regards interoperability of spatial data sets and services",
+        "descriptiveResult": "Datasettet følger norsk spesifikasjon"
+      },
+      {
+        "nameOfMeasure": "SOSI produktspesifikasjon: Bunnsedimenter kornstørrelse",
+        "descriptiveResult": "Dataene er ikke vurdert iht produktspesifikasjonen"
+      },
+      {
+        "nameOfMeasure": "Sosi applikasjonsskjema",
+        "descriptiveResult": "SOSI-filer er ikke vurdert i henhold til applikasjonsskjema"
+      },
+      {
+        "nameOfMeasure": "Sosi applikasjonsskjema",
+        "descriptiveResult": "GML-filer er ikke vurdert i henhold til applikasjonsskjema"
+      },
+      {
+        "nameOfMeasure": "Prosentvis dekning i forhold til datasettets utstrekning",
+        "measureDescription": "Datasettets faktiske kartlagte areal i forhold til datasettets spesifiserte utstrekning",
+        "result": "5"
+      },
+      {
+        "nameOfMeasure": "Prosentvis oppfyllelse av FAIR-prinsipper",
+        "measureDescription": "Angir fullstendighet i forhold til krav fra FAIR-prinsippene (The FAIR Guiding Principles for scientific data management and stewardship)",
+        "result": "95"
+      }
+    ]
+  },
+  "maintenanceSection": {
+    "maintenanceAndUpdateFrequency": "Etter behov",
+    "maintenanceAndUpdateStatement": "Kontinuerlig oppdatert"
+  },
+  "dataCaptureAndProductionSection": {
+    "DataAcquisitionAndProcessing": {
+      "dataCaptureStatement": "Datasettet er tolket og digitalisert av NGU, men grunnlaget for tolkninger er data fra Norges geologiske undersøkelse (NGU), Statens kartverk sjødivisjonen (SKS), Havforskningsinstituttet (HI), Forsvarets Forskningsinstitutt (FFI). Kornstørrelsesdata er basert tolkning av video av sjøbunnen, tolkning av digitale reflektivitetsdata, samt tolkning av analoge og digitale seismiske data. Akustiske data og video er verifisert med analyser av bunnprøver. Detaljerte vanndypsdata har inngått som støtte i tolkningen. Datatemaet Bunnsedimenter (kornstørrelse) er digitalisert og tilrettelagt vha. ArcGIS verktøy. Metodikken er beskrevet i egenskapsfeltene Målemetode og Geopåvisningtype."
+    }
+  },
+  "portrayal": {
+    "name": "Tegneregler",
+    "linkage": "https://register.geonorge.no/tegneregler/bunnsedimenter-kornstørrelse"
+  },
+  "deliverySection": [
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Geonorge nedlastning",
+          "deliveryService": {
+            "serviceEndpoint": "https://nedlasting.ngu.no/api/capabilities/79f0f17d-9f62-456d-b1a9-2a8c754c51c4",
+            "serviceProperty": {
+              "type": "Geonorge nedlastning",
+              "value": "GEONORGE:DOWNLOAD"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "FGDB"
+          },
+          {
+            "formatName": "SOSI"
+          },
+          {
+            "formatName": "GML"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "landsfiler",
+          "deliveryMediumName": "OGC API-Features",
+          "deliveryService": {
+            "serviceEndpoint": "ttps://geo.ngu.no/api/features/bunnsedimentkornstorrelse/collections/bunnsedimentkornstordetalj/",
+            "serviceProperty": {
+              "type": "OGC API-Features",
+              "value": "OGC:API-Features"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GeoJSON"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Egen nedlastningsside",
+          "deliveryService": {
+            "serviceEndpoint": "https://geo.ngu.no/download/order?dataset=700",
+            "serviceProperty": {
+              "type": "Egen nedlastningsside",
+              "value": "WWW:DOWNLOAD-1.0-http--download"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "FGDB"
+          },
+          {
+            "formatName": "GML"
+          },
+          {
+            "formatName": "SOSI"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Atom Feed",
+          "deliveryService": {
+            "serviceEndpoint": "https://nedlasting.ngu.no/api/atom/79f0f17d-9f62-456d-b1a9-2a8c754c51c4",
+            "serviceProperty": {
+              "type": "Atom Feed",
+              "value": "W3C:AtomFeed"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "FGDB"
+          },
+          {
+            "formatName": "GML"
+          },
+          {
+            "formatName": "SOSI"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Bunnsedimenter (kornstørrelse) detaljert",
+          "deliveryService": {
+            "serviceEndpoint": "https://geo.ngu.no/mapserver/MarineGrunnkartWMS?REQUEST=GetCapabilities&SERVICE=WMS",
+            "serviceProperty": {
+              "type": "Bunnsedimenter (kornstørrelse) detaljert",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "image/png",
+            "version": "1.0"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Bunnfellingsområder",
+          "deliveryService": {
+            "serviceEndpoint": "https://geo.ngu.no/mapserver/MarineGrunnkartWMS/?request=getcapabilities&service=wms",
+            "serviceProperty": {
+              "type": "Bunnfellingsområder",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "image/png",
+            "version": "1.3.0"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Marine bunnsedimenter WMS",
+          "deliveryService": {
+            "serviceEndpoint": "https://geo.ngu.no/mapserver/MarinBunnsedimenterWMS/?request=getcapabilities&service=wms&version=1.3.0",
+            "serviceProperty": {
+              "type": "Marine bunnsedimenter WMS",
+              "value": "WMS-tjeneste"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "png",
+            "version": "1.0"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "GeoPackage: bunnsedimenter-kornstrrelse-uml",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_ngu/main/produktspesifikasjon/bunnsedimenter-kornstorrelse-detaljert/bunnsedimenter-kornstrrelse-uml/bunnsedimenter-kornstrrelse-uml.gpkg",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GPKG"
+          }
+        ]
+      }
+    }
+  ],
+  "metadataSection": {
+    "metadataStandard": "ISO19115",
+    "metadataStandardVersion": "2003",
+    "metadataDate": "2026-12-15",
+    "language": "nor",
+    "contact": {
+      "organizationName": "Norges geologiske undersøkelse",
+      "individualName": "Janne Grete Wesche",
+      "logo": "https://register.geonorge.no/data/organizations/970188290_NGU_hovedlogo_svart.svg thumbnail.png",
+      "electronicMailAddress": "metadataansvarlig@ngu.no",
+      "role": "pointOfContact"
+    },
+    "metadataIdentifier": {
+      "authority": "Geonorge",
+      "code": "79f0f17d-9f62-456d-b1a9-2a8c754c51c4",
+      "codeSpace": "https://kartkatalog.geonorge.no/metadata/",
+      "metadataLinkage": "https://kartkatalog.geonorge.no/metadata/79f0f17d-9f62-456d-b1a9-2a8c754c51c4"
+    }
+  },
+  "additionalReferences": [
+    {
+      "title": "Hjelp",
+      "href": "https://www.ngu.no/Mareano/Kornstorrelse.html"
+    },
+    {
+      "title": "Produktark",
+      "href": "https://register.geonorge.no/produktark/bunnsedimenter-kornstørrelse-detaljert"
+    },
+    {
+      "title": "Produktside",
+      "href": "http://www.ngu.no/emne/bunnsedimenter"
+    }
+  ],
+  "chapterAutofill": {
+    "om_spesifikasjonen": 10,
+    "om_produktet": 173,
+    "formaal": 59,
+    "bruksomraade": 35,
+    "omfang": 30,
+    "datainnhold_og_struktur": 0,
+    "referansesystem": 45,
+    "datakvalitet": 105,
+    "datafangst_og_produksjon": 83,
+    "vedlikehold": 4,
+    "presentasjon": 2,
+    "leveranse": 70,
+    "metadata": 18,
+    "tilleggsinformasjon": 87,
+    "datamodell": 3683
+  },
+  "specificationContact": "Norges geologiske undersøkelse, [Sigrid.Elvenes@ngu.no](mailto:Sigrid.Elvenes@ngu.no)"
+}

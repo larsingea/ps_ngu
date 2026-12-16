@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?><ShapeChangeResult xmlns="http://www.interactive-instruments.de/ShapeChange/Result" xmlns:r="http://www.interactive-instruments.de/ShapeChange/Result" config="/home/runner/work/ps_ngu/ps_ngu/produktspesifikasjon/bunnsedimenter-kornstorrelse-detaljert/bunnsedimenter-kornstrrelse-uml/schema/shapechange-config.xml" end="Wed Dec 16 09:08:53 UTC 2026" resultCode="0" start="Wed Dec 16 09:08:49 UTC 2026" version="4.0.0">
+  <Messages>
+    <ProcessFlowInfo message="---------- Semantic validation of ShapeChange configuration: START ----------"/>
+    <Info message="Validating input parameters."/>
+    <Info message="Validation of input parameters completed."/>
+    <Info message="Validating log parameters."/>
+    <Info message="Validation of log parameters completed."/>
+    <ProcessFlowInfo message="--- Validating transformer with @id 'LDPROXY_FLAT' ..."/>
+    <ProcessFlowInfo message="--- Validating target with @class 'de.interactive_instruments.shapechange.core.target.ldproxy2.Ldproxy2Target' and @inputs 'LDPROXY_FLAT' ..."/>
+    <ProcessFlowInfo message="---------- Semantic validation of ShapeChange configuration: COMPLETE ----------"/>
+    <ProcessFlowInfo message="Now processing transformation 'LDPROXY_FLAT' for input ID: 'INPUT'."/>
+    <ProcessFlowInfo message="========== processing phase =========="/>
+    <ProcessFlowInfo message="---------- now processing: rule-trf-prop-flatten-types ----------"/>
+    <ProcessFlowInfo message="========== postprocessing phase =========="/>
+    <ProcessFlowInfo message="---------- TransformationManager postprocessing: validating constraints ----------"/>
+    <ProcessFlowInfo message="Performed transformation for transformer ID 'LDPROXY_FLAT' for input ID: 'INPUT'.&#10;-------------------------------------------------"/>
+    <ProcessFlowInfo message="Application schema found, package name: 'bunnsedimenter-kornstrrelse-uml', target namespace: 'https://skjema.geonorge.no/SOSI/produktspesifikasjon/bunnsedimenter-kornstorrelse-detaljert/bunnsedimenter-kornstrrelse-uml/1.0'"/>
+    <ProcessFlowInfo message="Now processing target 'Ldproxy (v2)' for input 'LDPROXY_FLAT'."/>
+    <Info message="The target configuration does not contain advanced process configuration infos."/>
+    <Error message="Type 'Dataavgrensning' has one or more supertypes. Conversion of inheritance relationships is only supported by this target if parameter 'enableFragments' is set to 'true'. The relationship will be ignored.">
+      <Detail message="Context: class 'bunnsedimenter-kornstrrelse-uml::BunnsedimenterKornstørrelse-1.1::Dataavgrensning'"/>
+    </Error>
+    <Warning message="Type 'FellesegenskaperAvgrensning' is abstract. Conversion of abstract types is only supported by this target if parameter 'enableFragments' is set to 'true'. The type will be ignored.">
+      <Detail message="Context: class 'bunnsedimenter-kornstrrelse-uml::BunnsedimenterKornstørrelse-1.1::FellesegenskaperAvgrensning'"/>
+    </Warning>
+    <Warning message="Type 'FellesegenskaperKornstrFlate' is abstract. Conversion of abstract types is only supported by this target if parameter 'enableFragments' is set to 'true'. The type will be ignored.">
+      <Detail message="Context: class 'bunnsedimenter-kornstrrelse-uml::BunnsedimenterKornstørrelse-1.1::FellesegenskaperKornstrFlate'"/>
+    </Warning>
+    <Error message="Type 'GeolAvgrLinje' has one or more supertypes. Conversion of inheritance relationships is only supported by this target if parameter 'enableFragments' is set to 'true'. The relationship will be ignored.">
+      <Detail message="Context: class 'bunnsedimenter-kornstrrelse-uml::BunnsedimenterKornstørrelse-1.1::GeolAvgrLinje'"/>
+    </Error>
+    <Error message="Type 'KartbladKant' has one or more supertypes. Conversion of inheritance relationships is only supported by this target if parameter 'enableFragments' is set to 'true'. The relationship will be ignored.">
+      <Detail message="Context: class 'bunnsedimenter-kornstrrelse-uml::BunnsedimenterKornstørrelse-1.1::KartbladKant'"/>
+    </Error>
+    <Error message="Type 'KornstrFlate' has one or more supertypes. Conversion of inheritance relationships is only supported by this target if parameter 'enableFragments' is set to 'true'. The relationship will be ignored.">
+      <Detail message="Context: class 'bunnsedimenter-kornstrrelse-uml::BunnsedimenterKornstørrelse-1.1::KornstrFlate'"/>
+    </Error>
+    <Error message="Type 'LosmasseGrense' has one or more supertypes. Conversion of inheritance relationships is only supported by this target if parameter 'enableFragments' is set to 'true'. The relationship will be ignored.">
+      <Detail message="Context: class 'bunnsedimenter-kornstrrelse-uml::BunnsedimenterKornstørrelse-1.1::LosmasseGrense'"/>
+    </Error>
+    <Info message="Could not compute a label for codelist/enumeration 'TemaKvalitet'. A label is required for the ldproxy encoding as a codelist. Check the label template in the target configuration as well as the codelist/enumeration model, to ensure that a label can be created. Using the type name as label.">
+      <Detail message="Context: property 'bunnsedimenter-kornstrrelse-uml::TemaKvalitet'"/>
+    </Info>
+    <Info message="Could not compute a label for codelist/enumeration 'GeolPavisningstype'. A label is required for the ldproxy encoding as a codelist. Check the label template in the target configuration as well as the codelist/enumeration model, to ensure that a label can be created. Using the type name as label.">
+      <Detail message="Context: property 'bunnsedimenter-kornstrrelse-uml::GeolPavisningstype'"/>
+    </Info>
+    <Info message="Could not compute a label for codelist/enumeration 'Målemetode'. A label is required for the ldproxy encoding as a codelist. Check the label template in the target configuration as well as the codelist/enumeration model, to ensure that a label can be created. Using the type name as label.">
+      <Detail message="Context: property 'bunnsedimenter-kornstrrelse-uml::Målemetode'"/>
+    </Info>
+    <Info message="Could not compute a label for codelist/enumeration 'Medium'. A label is required for the ldproxy encoding as a codelist. Check the label template in the target configuration as well as the codelist/enumeration model, to ensure that a label can be created. Using the type name as label.">
+      <Detail message="Context: property 'bunnsedimenter-kornstrrelse-uml::Medium'"/>
+    </Info>
+    <Info message="Could not compute a label for codelist/enumeration 'SedKornstorrelse'. A label is required for the ldproxy encoding as a codelist. Check the label template in the target configuration as well as the codelist/enumeration model, to ensure that a label can be created. Using the type name as label.">
+      <Detail message="Context: property 'bunnsedimenter-kornstrrelse-uml::SedKornstorrelse'"/>
+    </Info>
+    <Info message="Could not compute a label for codelist/enumeration 'Gravbarhet'. A label is required for the ldproxy encoding as a codelist. Check the label template in the target configuration as well as the codelist/enumeration model, to ensure that a label can be created. Using the type name as label.">
+      <Detail message="Context: property 'bunnsedimenter-kornstrrelse-uml::Gravbarhet'"/>
+    </Info>
+    <ProcessFlowInfo message="Executed target class 'de.interactive_instruments.shapechange.core.target.ldproxy2.Ldproxy2Target' for input ID: 'LDPROXY_FLAT'.&#10;-------------------------------------------------"/>
+  </Messages>
+  <Results/>
+</ShapeChangeResult>

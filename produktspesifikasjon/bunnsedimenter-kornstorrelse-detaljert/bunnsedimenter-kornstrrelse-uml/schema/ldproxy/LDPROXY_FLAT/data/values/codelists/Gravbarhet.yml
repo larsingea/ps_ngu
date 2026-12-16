@@ -1,0 +1,9 @@
+---
+label: Gravbarhet
+description: "angivelse av om det er lett eller vanskelig å grave i havbunnen. Inndelingen er basert på sedimentfordeling, og angir både hvor enkelt det er å grave i bunnen og den forventede stabiliteten til det utgravde området."
+entries:
+  Gravbar, stabil grøft: "Gravbar, stabil grøft"
+  Gravbar, ustabil grøft: "Gravbar, ustabil grøft"
+  Ikke gravbar: Ikke gravbar
+  Vanskelig gravbar: Vanskelig gravbar
+sourceType: TEMPLATES

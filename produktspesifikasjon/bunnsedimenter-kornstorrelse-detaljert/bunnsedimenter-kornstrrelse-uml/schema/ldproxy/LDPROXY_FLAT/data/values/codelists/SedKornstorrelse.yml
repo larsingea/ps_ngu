@@ -1,0 +1,44 @@
+---
+label: SedKornstorrelse
+description: |-
+  klassifisering av sedimentene basert på kornstørrelsessammensetning
+  Eksempel: <b>Slamholdig grus</b>. Sand:silt+leir <1:1, grus 30-80% betyr at sedimentet består av 30-80% grus, og i de øvrige 20-70% er innholdet av slam (silt+leire) større enn innholdet av sand.
+entries:
+  Antropogent materiale: Antropogent materiale
+  Bart fjell: Bart fjell
+  Biogent materiale: Biogent materiale
+  Fin sand: Fin sand
+  Grov sand: Grov sand
+  Grus: Grus
+  Grus og stein: Grus og stein
+  Grus, stein og blokk: "Grus, stein og blokk"
+  Grusholdig sand: Grusholdig sand
+  Grusholdig sandholdig slam: Grusholdig sandholdig slam
+  Grusholdig slam: Grusholdig slam
+  Grusholdig slamholdig sand: Grusholdig slamholdig sand
+  Harde sedimenter eller sedimentære bergarter: Harde sedimenter eller sedimentære bergarter
+  Leire: Leire
+  Leirholdig sand: Leirholdig sand
+  Organisk slam: Organisk slam
+  Sand: Sand
+  Sand og blokk: Sand og blokk
+  Sand, grus og stein: "Sand, grus og stein"
+  Sand, grus, stein og blokk: "Sand, grus, stein og blokk"
+  Sandholdig grus: Sandholdig grus
+  Sandholdig leire: Sandholdig leire
+  Sandholdig silt: Sandholdig silt
+  Sandholdig slam: Sandholdig slam
+  Silt: Silt
+  Siltholdig sand: Siltholdig sand
+  Slam: Slam
+  Slam med blokker av sedimenter: Slam med blokker av sedimenter
+  Slam og sand med grus, stein og blokk: "Slam og sand med grus, stein og blokk"
+  Slam/sand og stein/blokk: Slam/sand og stein/blokk
+  Slamholdig grus: Slamholdig grus
+  Slamholdig sand: Slamholdig sand
+  Slamholdig sandholdig grus: Slamholdig sandholdig grus
+  Stein og blokk: Stein og blokk
+  Stein/blokk med slam-/sanddekke: Stein/blokk med slam-/sanddekke
+  Tynt eller usammenhengende sedimentdekke over berggrunn: Tynt eller usammenhengende sedimentdekke over berggrunn
+  Uspesifisert: Uspesifisert
+sourceType: TEMPLATES
