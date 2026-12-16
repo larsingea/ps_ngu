@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Områdeobjekt",
+    "description": "Definisjon kommer her",
+    "abstract": true,
+    "attributes": [
+      {
+        "name": "område",
+        "type": "GM_Surface",
+        "cardinality": "1",
+        "description": "Omriss av underliggende objekt"
+      }
+    ]
+  },
+  {
+    "name": "Punktobjekt",
+    "description": "Her kommer definisjon",
+    "abstract": true,
+    "attributes": [
+      {
+        "name": "punkt",
+        "type": "GM_Point",
+        "cardinality": "1",
+        "description": "Geopmetri for punktobjekter"
+      }
+    ]
+  },
+  {
+    "name": "Grunnundersøkelser",
+    "description": "Definisjon kommer her",
+    "abstract": false,
+    "attributes": []
+  }
+]
