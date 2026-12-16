@@ -1,0 +1,19 @@
+metadataId: e84be2c5-cb0a-43c5-b702-d3f7901cd14d
+output_directory: produktspesifikasjon
+product_slug: grunnundersokelser_utvidet_full_modell_ogc_api_features
+updated: '2026-12-16'
+scopes:
+- name: Grunnundersokelser_utvidet
+  url: https://geo.ngu.no/api/features/grunnundersokelser_utvidet
+  generator: ogc_feature_api
+  description: OGC API-Features fra Norges geologiske undersøkelse
+- name: Egen-modell
+  url: inputs/grunnundersokelser-utvidet-full-modell-ogc-api-features/egen-modell.feature_types.json
+  generator: custom
+  description: Datamodell (Egen datamodell)
+- name: Grunnundersøkelser SOSI UML
+  url: https://sosi.geonorge.no/svn/SOSI/SOSI%20Del%203/NGU/Grunnunders%C3%B8kelser.xml
+  generator: xmi
+  description: Datamodell fra UML
+  package: EAPK_18FE7172_5EAB_4ef5_AC39_5CB0CEFE422E
+  package_name: Grunnundersøkelser
