@@ -1,0 +1,156 @@
+---
+id: bunnsedimenter_dannelse_fra_uml
+enabled: true
+providerType: FEATURE
+providerSubType: SQL
+nativeCrs:
+  code: 25833
+  forceAxisOrder: NONE
+nativeTimeZone: Europe/Oslo
+connectionInfo:
+  database: FIXME
+  host: FIXME
+  user: FIXME
+  password: FIXME-base64-encoded
+  schemas:
+  - public
+sourcePathDefaults:
+  primaryKey: objid
+  sortKey: objid
+types:
+  dataavgrensning:
+    sourcePath: /dataavgrensning
+    type: OBJECT
+    objectType: Dataavgrensning
+    description: "generell avgrensningslinje, f.eks. mellom datasett med ulik kvalitet, innhold eller detaljering"
+    properties:
+      oid:
+        sourcePath: objid
+        type: INTEGER
+        role: ID
+      grense:
+        sourcePath: grense
+        type: GEOMETRY
+        role: PRIMARY_GEOMETRY
+        geometryType: LINE_STRING
+        description: forløp som følger overgang mellom ulike fenomener
+        constraints:
+          required: true
+  fiktivdelelinje:
+    sourcePath: /fiktivdelelinje
+    type: OBJECT
+    objectType: FiktivDelelinje
+    description: |-
+      linje for å dele opp store flateobjekter
+
+      Merknad:
+      En del produktspesifikasjoner benytter spesifikke fiktive delelinjer.
+    properties:
+      oid:
+        sourcePath: objid
+        type: INTEGER
+        role: ID
+      grense:
+        sourcePath: grense
+        type: GEOMETRY
+        role: PRIMARY_GEOMETRY
+        geometryType: LINE_STRING
+        description: forløp som følger overgang mellom ulike fenomener
+        constraints:
+          required: true
+  geolavgrlinje:
+    sourcePath: /geolavgrlinje
+    type: OBJECT
+    objectType: GeolAvgrLinje
+    description: |-
+      generell avgrensning av geologisk objekt
+
+
+      -- Definition --
+      general delimitation of geological object
+    properties:
+      oid:
+        sourcePath: objid
+        type: INTEGER
+        role: ID
+      grense:
+        sourcePath: grense
+        type: GEOMETRY
+        role: PRIMARY_GEOMETRY
+        geometryType: LINE_STRING
+        description: |-
+          forløp som følger overgang mellom ulike fenomener
+
+          -- Definition --
+          course follwing the transition between different real world phenomena
+        constraints:
+          required: true
+  losmasseflate:
+    sourcePath: /losmasseflate
+    type: OBJECT
+    objectType: LosmasseFlate
+    description: |-
+      areal hvor løsmasser/sedimenter har samme kornstørrelse
+      Merknad:
+      Kornstørrelseflate må ha enten sedKornstorrelse eller losmKornstorrelse, sedKornstorrelse gjelder for kartlegging marint/i sjø - mens losmKornstorrelse gjelder for kartlegging på land.
+    properties:
+      oid:
+        sourcePath: objid
+        type: INTEGER
+        role: ID
+      område:
+        sourcePath: område
+        type: GEOMETRY
+        role: PRIMARY_GEOMETRY
+        geometryType: POLYGON
+        description: objektets utstrekning
+        constraints:
+          required: true
+      losmassetype:
+        sourcePath: losmassetype
+        type: STRING
+        description: kvartærgeologiske løsmassetyper (jordartstyper)
+        constraints:
+          codelist: Losmassetype
+          required: true
+      losmassetypeNavn:
+        sourcePath: losmassetypenavn
+        type: STRING
+        description: kvartærgeologiske løsmassetyper (jordartstyper)
+        constraints:
+          required: true
+      avgrensning:
+        sourcePath: "[objid=losmasseflateobjid]LosmasseFlate_avgrensning/[fiktivdelelinjeobjid=objid]fiktivdelelinje"
+        type: OBJECT_ARRAY
+        objectType: Link
+        constraints:
+          minOccurrence: 0
+        properties:
+          title:
+            sourcePath: objid
+            type: STRING
+            label: FiktivDelelinje-title
+          href:
+            sourcePath: objid
+            type: STRING
+            label: FiktivDelelinje-ID
+            transformations:
+            - stringFormat: "{{serviceUrl}}/collections/fiktivdelelinje/items/{{value}}"
+  losmassegrense:
+    sourcePath: /losmassegrense
+    type: OBJECT
+    objectType: LosmasseGrense
+    description: avgrensning av ulike typer løsmasser (jordarter)
+    properties:
+      oid:
+        sourcePath: objid
+        type: INTEGER
+        role: ID
+      grense:
+        sourcePath: grense
+        type: GEOMETRY
+        role: PRIMARY_GEOMETRY
+        geometryType: LINE_STRING
+        description: forløp som følger overgang mellom ulike fenomener
+        constraints:
+          required: true

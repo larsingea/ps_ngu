@@ -1,0 +1,14 @@
+---
+label: TemaKvalitet
+description: |-
+  kvaliteten på registrering/kartlegging av tema sett i forhold til faktiske forhold i naturen. Ulik tematisk oppløsning/generaliseringsgrad kan være styrt av temaets samfunnsmessige betydning, områdets arealmessige betydning eller prosjektets økonomi. Med nøyaktighet i denne sammenheng menes hvor korrekt registreringen avspeiler objektets posisjon i naturen og presisjonen i valg av tematisk innhold i forhold til generalisering
+
+  Merknad: Tematisk oppløsning/generaliseringsgrad kan være styrt av temaets samfunnsmessige betydning, områdets arealmessige betydning eller prosjektets målsetning
+entries:
+  God posisjonell- og tematisk nøyaktighet, god oppløsning, noe generalisert: "God posisjonell- og tematisk nøyaktighet, god oppløsning, noe generalisert"
+  Høy posisjonell- og tematisk nøyaktighet, høy oppløsning, lite generalisering: "Høy posisjonell- og tematisk nøyaktighet, høy oppløsning, lite generalisering"
+  Høyest mulig posisjonell og tematisk nøyaktighet: Høyest mulig posisjonell og tematisk nøyaktighet
+  Lav posisjonell- og tematisk nøyaktighet, lav oppløsning, med generalisering: "Lav posisjonell- og tematisk nøyaktighet, lav oppløsning, med generalisering"
+  Meget lav posisjonell- og tematisk nøyaktighet, meget lav oppløsning, stor grad generalisert: "Meget lav posisjonell- og tematisk nøyaktighet, meget lav oppløsning, stor grad generalisert"
+  Meget lav posisjonell- og tematisk nøyaktighet, sterkt generalisert: "Meget lav posisjonell- og tematisk nøyaktighet, sterkt generalisert"
+sourceType: TEMPLATES
