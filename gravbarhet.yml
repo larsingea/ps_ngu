@@ -1,0 +1,19 @@
+metadataId: 6f383993-592d-4c1f-bcaf-e4c905af6ddb
+output_directory: produktspesifikasjon
+product_slug: gravbarhet
+updated: '2026-12-16'
+scopes:
+- name: Gravbarhet
+  url: https://geo.ngu.no/api/features/gravbarhet
+  generator: ogc_feature_api
+  description: OGC API – Features (koblet til datasettet i Geonorge)
+- name: gravbar
+  url: https://sosi.geonorge.no/svn/SOSI/SOSI%20Del%203/NGU/Gravbarhet-1.0.xml
+  generator: xmi
+  description: Datamodell (SOSI UML (XMI))
+  package: EAPK_A2CE45FE_C61C_478d_B0A9_6369F3F535E6
+  package_name: Gravbarhet
+- name: EgenModell
+  url: inputs/gravbarhet/egenmodell.feature_types.json
+  generator: custom
+  description: Datamodell (Egen datamodell)
