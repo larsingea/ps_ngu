@@ -1,0 +1,13 @@
+metadataId: 79f0f17d-9f62-456d-b1a9-2a8c754c51c4
+output_directory: produktspesifikasjon
+product_slug: bunnsedimenter_kornstorrelse_detaljert
+updated: '2026-12-16'
+outputs: geopackage,ldproxy
+ldproxy_provider: postgis
+scopes:
+- name: Bunnsedimenter kornstørrelse UML
+  url: https://sosi.geonorge.no/svn/SOSI/SOSI%20Del%203/NGU/BunnsedimenterKornst%C3%B8rrelse-1.1.xml
+  generator: xmi
+  description: Datamodell fra SOSI UML
+  package: EAPK_916B788E_2791_496c_BB1F_C3C23A262560
+  package_name: Bunnsedimenter kornstørrelse
