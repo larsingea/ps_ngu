@@ -86,3 +86,9 @@ properties:
           description: >-
             (Valgfri) tilleggsleveranser for denne datakilden, komma-separert. Overstyrer
             produktets outputs; tom streng betyr ingen tilleggsleveranser.
+        ea_diagrams:
+          type: boolean
+          description: >-
+            (Valgfri, bare XMI) bruk EAs egne diagrambilder fra objektkatalogen
+            (objektkatalog.geonorge.no) i stedet for genererte PlantUML-diagrammer. Diagrammer
+            uten bilde i objektkatalogen tas ikke med; finnes ingen, brukes PlantUML.
